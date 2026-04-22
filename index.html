@@ -1,0 +1,1844 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reproductive Years Hormone Balance Protocol — Thrive Phase</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+/* ══════════════════════════════════════
+   DESIGN TOKENS — HIGH CONTRAST SYSTEM
+   All text on light bg: #1a1a2e (near-black)
+   All text on dark bg:  #f0eaf8 (near-white)
+   Body text always ≥ 14px, muted ≥ 13px
+   ══════════════════════════════════════ */
+:root {
+  /* Brand */
+  --ink:       #1a1a2e;
+  --ink-soft:  #2d2540;
+  --plum:      #1e6868;
+  --plum-l:    #3a9898;
+  --plum-xl:   #7ecece;
+  --rose:      #b5485e;
+  --rose-l:    #d4778a;
+  --rose-xl:   #f0c4cc;
+  --gold:      #b8871a;
+  --gold-l:    #d4a843;
+  --gold-xl:   #f2d894;
+  --teal:      #2a7070;
+  --teal-l:    #3a9898;
+  --teal-xl:   #a8d8d8;
+  --sage:      #3d6642;
+  --sage-l:    #5a8f60;
+  --sage-xl:   #b4d4b8;
+  /* Backgrounds */
+  --bg-page:   #f8f4f0;
+  --bg-card:   #ffffff;
+  --bg-warm:   #faf0e8;
+  --bg-cool:   #f0f4fa;
+  --bg-sage:   #eef5ee;
+  --bg-teal:   #eaf5f5;
+  --bg-rose:   #fdf0f3;
+  --bg-plum:   #f4f0fa;
+  --bg-gold:   #fdf8ec;
+  /* Text — always readable */
+  --text-body: #1a1a2e;    /* near black — all body */
+  --text-sub:  #3a3050;    /* dark purple-grey — secondary */
+  --text-muted:#5a5070;    /* readable muted — never too light */
+  --text-light:#f0eaf8;    /* on dark backgrounds */
+  --text-mid:  #e0d5f0;    /* secondary on dark backgrounds */
+  /* Structure */
+  --border:    rgba(107,63,160,0.14);
+  --shadow:    0 4px 24px rgba(26,26,46,0.09);
+  --radius:    16px;
+}
+
+/* ── RESET ── */
+*, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior:smooth; font-size:16px; }
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--bg-page);
+  color: var(--text-body);
+  line-height: 1.75;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ══════════════════════════════════════
+   HERO
+   ══════════════════════════════════════ */
+.hero {
+  background: var(--ink);
+  padding: 72px 52px 60px;
+  position: relative;
+  overflow: hidden;
+}
+.hero::before {
+  content: '';
+  position: absolute; top: -140px; right: -120px;
+  width: 520px; height: 520px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(107,63,160,0.32) 0%, transparent 65%);
+  pointer-events: none;
+}
+.hero::after {
+  content: '';
+  position: absolute; bottom: -90px; left: 36%;
+  width: 340px; height: 340px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(181,72,94,0.22) 0%, transparent 65%);
+  pointer-events: none;
+}
+.hero-badge {
+  display: inline-block;
+  font-size: 10px; letter-spacing: 3.5px; text-transform: uppercase;
+  color: var(--gold-l); border: 1px solid rgba(212,168,67,0.45);
+  padding: 5px 18px; border-radius: 30px; margin-bottom: 22px;
+  position: relative;
+}
+.hero h1 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(42px, 6vw, 80px);
+  font-weight: 300; line-height: 1.05;
+  color: #f0eaf8;                        /* ← near white, high contrast */
+  position: relative; margin-bottom: 18px;
+}
+.hero h1 em { font-style: italic; color: var(--plum-xl); }
+.hero-desc {
+  font-size: 15px; font-weight: 400;
+  color: #c8bcdc;                        /* ← readable on dark */
+  max-width: 620px; line-height: 1.78;
+  position: relative; margin-bottom: 32px;
+}
+.hero-chips { display: flex; flex-wrap: wrap; gap: 8px; position: relative; }
+.chip {
+  font-size: 11px; letter-spacing: 0.4px;
+  border: 1px solid rgba(240,234,248,0.25);
+  color: #c8bcdc; padding: 5px 15px; border-radius: 30px;
+}
+
+/* ══════════════════════════════════════
+   NAVIGATION
+   ══════════════════════════════════════ */
+.nav-wrap {
+  background: #ffffff;
+  border-bottom: 2px solid var(--border);
+  position: sticky; top: 0; z-index: 200;
+  box-shadow: 0 2px 14px rgba(26,26,46,0.08);
+}
+.nav-inner {
+  max-width: 1320px; margin: 0 auto;
+  display: flex; overflow-x: auto;
+  padding: 0 24px; scrollbar-width: none;
+}
+.nav-inner::-webkit-scrollbar { display: none; }
+.nav-tab {
+  flex-shrink: 0; padding: 16px 18px;
+  font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase;
+  font-weight: 600; color: var(--text-muted);   /* ← #5a5070 readable */
+  cursor: pointer; border-bottom: 3px solid transparent;
+  transition: all 0.2s; white-space: nowrap;
+}
+.nav-tab:hover { color: var(--plum); }
+.nav-tab.active { color: var(--plum); border-bottom-color: var(--plum); }
+
+/* ══════════════════════════════════════
+   MAIN LAYOUT
+   ══════════════════════════════════════ */
+.main { max-width: 1320px; margin: 0 auto; padding: 0 28px 100px; }
+.section { display: none; padding-top: 52px; }
+.section.active { display: block; }
+
+/* ══════════════════════════════════════
+   SECTION HEADERS
+   ══════════════════════════════════════ */
+.sec-head { margin-bottom: 36px; }
+.eyebrow {
+  display: block;
+  font-size: 10px; letter-spacing: 3.5px; text-transform: uppercase;
+  color: var(--plum); font-weight: 600; margin-bottom: 8px;
+}
+.sec-head h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(30px, 4.5vw, 48px);
+  font-weight: 300; line-height: 1.12;
+  color: var(--text-body);               /* ← always near-black */
+}
+.sec-head h2 em { font-style: italic; color: var(--rose); }
+.sec-head p {
+  font-size: 15px; color: var(--text-sub); /* ← #3a3050 not grey */
+  margin-top: 12px; max-width: 780px; line-height: 1.78;
+}
+.accent-bar {
+  width: 56px; height: 3px; margin-top: 16px; border-radius: 2px;
+  background: linear-gradient(90deg, var(--plum), var(--rose));
+}
+
+/* ══════════════════════════════════════
+   DISCLAIMER
+   ══════════════════════════════════════ */
+.disclaimer {
+  background: var(--bg-gold);
+  border-left: 4px solid var(--gold-l);
+  padding: 16px 22px; border-radius: 0 12px 12px 0;
+  font-size: 13px; color: var(--text-sub); /* ← readable, not washed out */
+  margin-bottom: 32px; line-height: 1.65;
+}
+.disclaimer strong { color: var(--ink); }
+
+/* ══════════════════════════════════════
+   CARDS
+   ══════════════════════════════════════ */
+.grid { display: grid; gap: 18px; margin-bottom: 32px; }
+.g2  { grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); }
+.g3  { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+.g4  { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+
+.card {
+  background: var(--bg-card);
+  border-radius: var(--radius); padding: 26px;
+  border: 1px solid var(--border); box-shadow: var(--shadow);
+}
+.card.warm  { background: var(--bg-warm); }
+.card.cool  { background: var(--bg-cool); }
+.card.sage  { background: var(--bg-sage); }
+.card.rose  { background: var(--bg-rose); }
+.card.gold  { background: var(--bg-gold); }
+.card.plum  { background: var(--bg-plum); }
+
+/* DARK CARDS — all text light */
+.card.dark  { background: var(--ink); }
+.card.dark .card-tag,
+.card.dark h3,
+.card.dark h4,
+.card.dark p,
+.card.dark li,
+.card.dark .body-text { color: var(--text-light) !important; }
+.card.dark p.sub { color: var(--text-mid) !important; }
+
+.card-tag {
+  font-size: 9.5px; letter-spacing: 2.5px; text-transform: uppercase;
+  font-weight: 700; margin-bottom: 10px; display: block;
+}
+/* Tag colors — all against their respective card backgrounds */
+.tag-plum  { color: var(--plum); }
+.tag-rose  { color: var(--rose); }
+.tag-gold  { color: var(--gold); }
+.tag-teal  { color: var(--teal); }
+.tag-sage  { color: var(--sage); }
+.tag-light { color: var(--plum-xl); }   /* on dark cards */
+
+.card h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 21px; font-weight: 400; margin-bottom: 10px;
+  line-height: 1.22; color: var(--text-body);
+}
+.card h3 em { font-style: italic; }
+
+/* All body text in cards — dark and readable */
+.card p, .card li, .body-text {
+  font-size: 14px;
+  color: var(--text-sub);               /* ← #3a3050, NOT grey-washed */
+  line-height: 1.72;
+}
+.card p.muted, .muted-text {
+  font-size: 13.5px;
+  color: var(--text-muted);             /* ← #5a5070, still legible */
+  line-height: 1.68;
+}
+
+/* Pills */
+.pills { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 12px; }
+.pill {
+  font-size: 11.5px; padding: 4px 12px;
+  border-radius: 20px; font-weight: 600;
+}
+.pill.p { background: rgba(107,63,160,0.12); color: var(--plum); }
+.pill.r { background: rgba(181,72,94,0.12);  color: var(--rose); }
+.pill.g { background: rgba(61,102,66,0.12);  color: var(--sage); }
+.pill.t { background: rgba(42,112,112,0.12); color: var(--teal); }
+.pill.gold { background: rgba(184,135,26,0.12); color: var(--gold); }
+
+/* ══════════════════════════════════════
+   TABLES
+   ══════════════════════════════════════ */
+.tbl-wrap { border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); margin-bottom: 28px; }
+table { width: 100%; border-collapse: collapse; }
+thead tr { background: var(--ink); }
+thead th {
+  color: var(--rose-xl);                /* ← pale rose on dark = readable */
+  font-size: 11px; letter-spacing: 2px; text-transform: uppercase;
+  padding: 14px 18px; text-align: left; font-weight: 600;
+}
+tbody td {
+  padding: 13px 18px; font-size: 13.5px;
+  color: var(--text-sub);               /* ← dark readable text */
+  border-bottom: 1px solid var(--border);
+  background: #ffffff; vertical-align: top; line-height: 1.65;
+}
+tbody tr:nth-child(even) td { background: var(--bg-warm); }
+tbody tr:last-child td { border-bottom: none; }
+td strong { color: var(--text-body); font-weight: 600; }
+td em { color: var(--plum); font-style: normal; font-weight: 600; }
+
+/* ══════════════════════════════════════
+   CYCLE PHASE BLOCKS
+   ══════════════════════════════════════ */
+.phase-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 18px; margin-bottom: 28px; }
+
+.phase-block { border-radius: var(--radius); overflow: hidden; border: 1px solid var(--border); box-shadow: var(--shadow); }
+
+.phase-top { padding: 24px 22px 18px; }
+/* Each phase has its own dark-ish top bg — text must be light */
+.phase-top * { color: #f0eaf8 !important; }
+.phase-dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; margin-bottom: 12px; }
+.phase-label { font-size: 9px; letter-spacing: 3px; text-transform: uppercase; font-weight: 600; opacity: 0.6; margin-bottom: 5px; }
+.phase-name { font-family: 'Cormorant Garamond', serif; font-size: 26px; font-weight: 300; line-height: 1.1; margin-bottom: 3px; }
+.phase-days { font-size: 11px; opacity: 0.55; letter-spacing: 1px; margin-bottom: 8px; }
+.phase-desc { font-size: 13px; opacity: 0.78; line-height: 1.65; }
+
+.phase-body { background: #ffffff; padding: 20px 22px; }
+
+.phase-section { margin-bottom: 18px; }
+.phase-section:last-child { margin-bottom: 0; }
+.phase-sec-label {
+  display: block;
+  font-size: 10px; letter-spacing: 2px; text-transform: uppercase;
+  font-weight: 700; margin-bottom: 8px;
+}
+.phase-list { list-style: none; }
+.phase-list li {
+  font-size: 13.5px;
+  color: var(--text-sub);               /* ← dark, legible */
+  padding: 5px 0;
+  border-bottom: 1px solid rgba(107,63,160,0.07);
+  line-height: 1.62;
+}
+.phase-list li:last-child { border-bottom: none; }
+.phase-list li::before { content: '→  '; font-size: 10px; font-weight: 700; }
+
+/* ══════════════════════════════════════
+   WORKOUT CARDS
+   ══════════════════════════════════════ */
+.workout-day { background: var(--bg-card); border-radius: var(--radius); border: 1px solid var(--border); overflow: hidden; margin-bottom: 20px; box-shadow: var(--shadow); }
+.workout-head { padding: 22px 26px; display: flex; align-items: center; gap: 16px; }
+/* workout-head always dark bg — force white text */
+.workout-head * { color: #f0eaf8 !important; }
+.workout-emoji { font-size: 30px; }
+.workout-head h3 { font-family: 'Cormorant Garamond', serif; font-size: 23px; font-weight: 300; }
+.workout-head p  { font-size: 11.5px; opacity: 0.65; margin-top: 2px; }
+.workout-body { padding: 22px 26px; }
+
+.ex-list { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+.ex-item {
+  display: grid;
+  grid-template-columns: 190px 1fr auto;
+  gap: 12px; align-items: start;
+  padding: 12px 16px; background: var(--bg-warm);
+  border-radius: 10px; border: 1px solid var(--border);
+}
+.ex-name { font-weight: 600; font-size: 13.5px; color: var(--text-body); }
+.ex-desc { font-size: 13px; color: var(--text-sub); line-height: 1.6; }
+.ex-sets {
+  font-size: 12px; font-weight: 700;
+  color: var(--plum);                   /* ← plum on warm bg = readable */
+  white-space: nowrap; text-align: right; padding-top: 2px;
+}
+.cortisol-box {
+  background: var(--bg-sage);
+  border-left: 4px solid var(--sage-l);
+  padding: 14px 18px; border-radius: 0 10px 10px 0;
+  margin-top: 14px;
+}
+.cortisol-box strong { color: var(--sage); font-size: 13px; display: block; margin-bottom: 4px; }
+.cortisol-box p { font-size: 13px; color: var(--text-sub); line-height: 1.65; }
+.weight-box {
+  background: var(--bg-gold);
+  border-left: 4px solid var(--gold-l);
+  padding: 14px 18px; border-radius: 0 10px 10px 0;
+  margin-top: 10px;
+}
+.weight-box strong { color: var(--gold); font-size: 13px; display: block; margin-bottom: 4px; }
+.weight-box p { font-size: 13px; color: var(--text-sub); line-height: 1.65; }
+
+/* ══════════════════════════════════════
+   MEDITATION CARDS
+   ══════════════════════════════════════ */
+.med-card { background: var(--bg-card); border-radius: var(--radius); overflow: hidden; border: 1px solid var(--border); box-shadow: var(--shadow); }
+.med-head { padding: 20px 22px; position: relative; }
+/* med-head is always dark bg */
+.med-head * { color: #f0eaf8; }
+.med-head h4 { font-family: 'Cormorant Garamond', serif; font-size: 20px; font-weight: 400; margin-bottom: 3px; }
+.med-head .m-sub { font-size: 11.5px; opacity: 0.72; }
+.med-head .m-dur {
+  position: absolute; top: 16px; right: 16px;
+  font-size: 10px; font-weight: 700;
+  background: rgba(255,255,255,0.2); padding: 4px 12px; border-radius: 20px;
+}
+.med-body { padding: 18px 22px; }
+.med-body p { font-size: 13.5px; color: var(--text-sub); line-height: 1.68; margin-bottom: 12px; }
+.med-body .benefit-label {
+  font-size: 10px; letter-spacing: 2px; text-transform: uppercase;
+  font-weight: 700; color: var(--plum); margin-bottom: 8px; display: block;
+}
+.med-link {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-size: 12.5px; font-weight: 600; padding: 9px 18px;
+  border-radius: 30px; text-decoration: none;
+  transition: all 0.2s; margin-right: 8px; margin-top: 8px;
+}
+.med-link:hover { opacity: 0.85; transform: translateY(-1px); }
+.med-link.it  { background: var(--plum); color: #fff; }
+.med-link.yt  { background: var(--rose); color: #fff; }
+.med-link.sp  { background: var(--sage); color: #fff; }
+/* IMPORTANT: update these href values to your real links */
+.link-note {
+  font-size: 11.5px; color: var(--text-muted);
+  margin-top: 8px; font-style: italic; line-height: 1.6;
+}
+
+/* ══════════════════════════════════════
+   JOURNAL PROMPTS
+   ══════════════════════════════════════ */
+.prompt-card {
+  background: var(--bg-card);
+  border-radius: var(--radius); padding: 24px;
+  border: 1px solid var(--border); box-shadow: var(--shadow);
+  position: relative; overflow: hidden;
+}
+.prompt-card::before {
+  content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 5px;
+}
+.prompt-card.pm::before { background: var(--rose); }
+.prompt-card.pf::before { background: var(--teal); }
+.prompt-card.po::before { background: var(--gold-l); }
+.prompt-card.pl::before { background: var(--plum); }
+.prompt-card.pd::before { background: var(--sage); }
+.prompt-phase {
+  font-size: 9.5px; letter-spacing: 2.5px; text-transform: uppercase;
+  font-weight: 700; margin-bottom: 8px; display: block;
+}
+.prompt-card h4 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 21px; font-weight: 400; margin-bottom: 14px;
+  color: var(--text-body);
+}
+.prompt-list { list-style: none; }
+.prompt-list li {
+  font-size: 13.5px; color: var(--text-sub);
+  padding: 9px 0; border-bottom: 1px solid rgba(107,63,160,0.08);
+  line-height: 1.65;
+}
+.prompt-list li:last-child { border-bottom: none; }
+.prompt-list li::before { content: '✦  '; font-size: 10px; color: var(--plum); font-weight: bold; }
+
+/* ══════════════════════════════════════
+   SOMATIC EXERCISES
+   ══════════════════════════════════════ */
+.somatic-card {
+  background: var(--bg-card);
+  border-radius: var(--radius); overflow: hidden;
+  border: 1px solid var(--border); box-shadow: var(--shadow);
+}
+.somatic-head {
+  padding: 20px 22px;
+  display: flex; align-items: center; gap: 16px;
+}
+.somatic-head * { color: #f0eaf8; }
+.somatic-icon {
+  width: 50px; height: 50px; border-radius: 14px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 24px; flex-shrink: 0;
+  background: rgba(255,255,255,0.15);
+}
+.somatic-head h4 { font-family: 'Cormorant Garamond', serif; font-size: 20px; font-weight: 400; margin-bottom: 3px; }
+.somatic-head .s-tag { font-size: 10px; letter-spacing: 1.5px; text-transform: uppercase; font-weight: 600; opacity: 0.72; }
+.somatic-body { padding: 20px 22px; }
+.somatic-steps { list-style: none; display: flex; flex-direction: column; gap: 9px; }
+.somatic-steps li {
+  font-size: 13.5px; color: var(--text-sub);
+  line-height: 1.65; padding: 12px 16px;
+  background: var(--bg-warm); border-radius: 10px;
+}
+.somatic-steps li strong {
+  display: block; margin-bottom: 3px;
+  font-size: 13.5px; color: var(--text-body); font-weight: 600;
+}
+.somatic-dur {
+  display: inline-block; font-size: 11.5px; font-weight: 700;
+  padding: 4px 12px; border-radius: 20px; margin-top: 12px;
+}
+
+/* ══════════════════════════════════════
+   HABIT TRACKER
+   ══════════════════════════════════════ */
+.tracker-wrap {
+  background: var(--bg-card);
+  border-radius: var(--radius); overflow: hidden;
+  border: 1px solid var(--border); box-shadow: var(--shadow); margin-bottom: 28px;
+}
+.tracker-top {
+  background: var(--ink); padding: 22px 26px;
+  display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+}
+.tracker-top h3 { font-family: 'Cormorant Garamond', serif; font-size: 24px; font-weight: 300; color: #f0eaf8; }
+.tracker-top p  { font-size: 12.5px; color: var(--plum-xl); margin-top: 3px; }
+.tracker-month-label {
+  font-size: 11px; font-weight: 600;
+  color: var(--plum-xl); letter-spacing: 2px; text-transform: uppercase;
+  padding: 4px 14px; border-radius: 20px; background: rgba(107,63,160,0.3);
+}
+.habit-section { padding: 22px 26px; }
+.habit-section-title {
+  font-size: 10px; letter-spacing: 2.5px; text-transform: uppercase;
+  font-weight: 700; color: var(--plum); margin-bottom: 14px; display: block;
+}
+.habit-grid { display: flex; flex-direction: column; gap: 4px; }
+.habit-header {
+  display: grid; grid-template-columns: 240px 1fr;
+  gap: 12px; padding: 0 0 8px;
+  border-bottom: 2px solid var(--border);
+}
+.habit-header span { font-size: 11px; font-weight: 600; color: var(--plum); letter-spacing: 1.5px; text-transform: uppercase; }
+.day-labels { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; }
+.day-lbl { font-size: 10px; font-weight: 700; color: var(--text-muted); text-align: center; }
+
+.habit-row {
+  display: grid; grid-template-columns: 240px 1fr;
+  gap: 12px; align-items: center;
+  padding: 8px 0; border-bottom: 1px solid rgba(107,63,160,0.07);
+}
+.habit-row:last-child { border-bottom: none; }
+.habit-info { display: flex; align-items: center; gap: 10px; }
+.habit-dot  { width: 11px; height: 11px; border-radius: 50%; flex-shrink: 0; }
+.habit-name { font-size: 13.5px; font-weight: 500; color: var(--text-body); }
+.habit-checks { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; }
+.hc {
+  width: 32px; height: 32px; border-radius: 8px;
+  border: 2px solid var(--border); display: flex; align-items: center;
+  justify-content: center; font-size: 11px; font-weight: 700;
+  color: var(--text-muted); cursor: pointer; transition: all 0.15s;
+  margin: 0 auto;
+}
+.hc:hover { border-color: var(--plum); color: var(--plum); }
+.hc.on { color: #ffffff; border-color: transparent; }
+
+.tracker-footer { padding: 18px 26px; background: var(--bg-warm); border-top: 1px solid var(--border); display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+.tracker-score { display: flex; align-items: center; gap: 14px; }
+.score-ring { width: 60px; height: 60px; position: relative; flex-shrink: 0; }
+.score-ring svg { transform: rotate(-90deg); }
+.score-pct {
+  position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+  font-size: 15px; font-weight: 700; color: var(--plum);
+}
+.score-label h4 { font-size: 14px; font-weight: 600; color: var(--text-body); }
+.score-label p  { font-size: 12.5px; color: var(--text-muted); }
+.tracker-btns { display: flex; gap: 10px; flex-wrap: wrap; }
+.tbtn {
+  padding: 10px 22px; border-radius: 30px; border: none;
+  font-size: 12.5px; font-weight: 600; cursor: pointer; transition: all 0.2s;
+  font-family: 'DM Sans', sans-serif;
+}
+.tbtn.pri { background: var(--plum); color: #fff; }
+.tbtn.pri:hover { background: #5a2e8a; }
+.tbtn.sec { background: transparent; color: var(--plum); border: 2px solid var(--plum); }
+.tbtn.sec:hover { background: var(--bg-plum); }
+.tbtn.rst { background: transparent; color: var(--text-muted); border: 2px solid var(--border); }
+.tbtn.rst:hover { color: var(--rose); border-color: var(--rose); }
+
+/* ══════════════════════════════════════
+   SUPPLEMENT + EO CARDS
+   ══════════════════════════════════════ */
+.supp-card {
+  background: var(--bg-card); border-radius: var(--radius);
+  padding: 20px 22px; border: 1px solid var(--border);
+  display: flex; gap: 14px; box-shadow: var(--shadow);
+}
+.supp-icon {
+  width: 44px; height: 44px; border-radius: 12px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 20px; flex-shrink: 0;
+  background: var(--bg-plum);
+}
+.supp-name { font-weight: 600; font-size: 13.5px; color: var(--text-body); margin-bottom: 2px; }
+.supp-dose { font-size: 11.5px; color: var(--plum); font-weight: 700; margin-bottom: 5px; }
+.supp-why  { font-size: 13px; color: var(--text-muted); line-height: 1.62; }
+
+.eo-card { background: var(--bg-card); border-radius: var(--radius); overflow: hidden; border: 1px solid var(--border); box-shadow: var(--shadow); }
+.eo-head  { padding: 20px 22px; }
+.eo-head * { color: #f0eaf8; }
+.eo-head h4 { font-family: 'Cormorant Garamond', serif; font-size: 20px; font-weight: 400; margin-bottom: 3px; }
+.eo-head .es { font-size: 11px; opacity: 0.72; }
+.eo-body { padding: 18px 22px; }
+.eo-drops { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+.eo-drop {
+  font-size: 12px; padding: 4px 12px; border-radius: 20px;
+  font-weight: 600; background: var(--bg-plum); color: var(--plum);
+  border: 1px solid rgba(107,63,160,0.18);
+}
+.eo-inst { font-size: 13.5px; color: var(--text-sub); line-height: 1.68; margin-bottom: 10px; }
+.eo-bens { display: flex; flex-wrap: wrap; gap: 6px; }
+.eb {
+  font-size: 11px; padding: 3px 10px; border-radius: 14px;
+  background: var(--bg-rose); color: var(--rose); font-weight: 600;
+  border: 1px solid rgba(181,72,94,0.18);
+}
+
+/* ══════════════════════════════════════
+   LIFESTYLE CARDS
+   ══════════════════════════════════════ */
+.ls-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin-bottom: 28px; }
+.ls-card { background: var(--ink); border-radius: var(--radius); padding: 26px; }
+.ls-icon { font-size: 28px; margin-bottom: 12px; }
+.ls-card h4 { font-family: 'Cormorant Garamond', serif; font-size: 20px; font-weight: 400; margin-bottom: 8px; color: #f0eaf8; }
+.ls-card p  { font-size: 13.5px; color: #c8bcdc; line-height: 1.68; } /* ← readable on dark */
+
+/* ══════════════════════════════════════
+   PRODUCT LINK BUTTONS
+   ══════════════════════════════════════ */
+.product-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.pl-btn {
+  display: inline-flex; align-items: center; gap: 7px;
+  font-size: 12.5px; font-weight: 600; padding: 7px 16px;
+  border-radius: 24px; text-decoration: none;
+  border: 2px solid; transition: all 0.2s;
+}
+.pl-btn:hover { opacity: 0.85; transform: translateY(-1px); }
+.pl-btn.dt { background: var(--bg-plum); color: var(--plum);  border-color: var(--plum); }
+.pl-btn.am { background: var(--bg-gold); color: var(--gold);  border-color: var(--gold-l); }
+.pl-btn.it { background: var(--bg-sage); color: var(--sage);  border-color: var(--sage-l); }
+.pl-btn.cv { background: var(--bg-rose); color: var(--rose);  border-color: var(--rose-l); }
+.pl-btn.wh { background: var(--bg-cool); color: var(--teal);  border-color: var(--teal-l); }
+
+/* ══════════════════════════════════════
+   IUD/HRT BLOCKS
+   ══════════════════════════════════════ */
+.opt-block {
+  background: var(--bg-card); border-radius: var(--radius);
+  padding: 28px; border-left: 5px solid;
+  margin-bottom: 18px; box-shadow: var(--shadow);
+}
+.opt-block h4 { font-family: 'Cormorant Garamond', serif; font-size: 22px; font-weight: 400; margin-bottom: 10px; color: var(--text-body); }
+.opt-block h4 em { font-style: italic; }
+.opt-block p { font-size: 14px; color: var(--text-sub); line-height: 1.72; margin-bottom: 10px; }
+.opt-block p:last-of-type { margin-bottom: 0; }
+
+/* ══════════════════════════════════════
+   HOW TO EDIT LINKS SECTION
+   ══════════════════════════════════════ */
+.edit-guide {
+  background: var(--ink); border-radius: var(--radius);
+  padding: 36px; margin-bottom: 28px;
+}
+.edit-guide h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 28px; font-weight: 300; margin-bottom: 6px;
+  color: #f0eaf8;
+}
+.edit-guide h3 em { font-style: italic; color: var(--plum-xl); }
+.edit-guide .eg-desc { font-size: 14px; color: #c8bcdc; line-height: 1.72; margin-bottom: 20px; }
+.edit-guide ol { padding-left: 22px; }
+.edit-guide ol li { font-size: 13.5px; color: #c8bcdc; line-height: 1.72; margin-bottom: 7px; }
+.edit-guide ol li strong { color: #f0eaf8; }
+code {
+  background: rgba(255,255,255,0.12); color: var(--gold-l);
+  padding: 2px 8px; border-radius: 5px;
+  font-family: 'Courier New', monospace; font-size: 12.5px;
+}
+.code-block {
+  background: rgba(0,0,0,0.38); border-radius: 10px;
+  padding: 18px 22px; font-family: 'Courier New', monospace;
+  font-size: 13px; color: var(--gold-xl);
+  line-height: 1.85; margin: 16px 0; overflow-x: auto;
+}
+.code-block .cm { color: rgba(240,234,248,0.4); font-style: italic; }
+.code-block .at { color: var(--teal-xl); }
+.code-block .vl { color: var(--rose-xl); }
+
+/* ══════════════════════════════════════
+   RESPONSIVE
+   ══════════════════════════════════════ */
+@media (max-width: 740px) {
+  .hero { padding: 52px 22px 46px; }
+  .main { padding: 0 16px 80px; }
+  .ex-item { grid-template-columns: 1fr; }
+  .habit-header, .habit-row { grid-template-columns: 1fr; }
+  .day-labels, .habit-checks { display: none; }
+}
+</style>
+</head>
+<body>
+
+<!-- ════════ HERO ════════ -->
+<div class="hero">
+  <div class="hero-badge">Complete Reproductive Years Wellness System</div>
+  <h1>Balance Your Hormones<br>In Your <em>Reproductive Years</em></h1>
+  <p class="hero-desc">Nutrition · Workouts · Cycle Syncing · Insight Timer Meditations · Journaling · Somatic Exercises · Habit Tracker · dōTERRA Oils · IUD & HRT Adaptations</p>
+  <div class="hero-chips">
+    <span class="chip">High Protein + Carb Cycling</span>
+    <span class="chip">Cycle Syncing — Full Protocol</span>
+    <span class="chip">Insight Timer Meditations</span>
+    <span class="chip">Journaling Prompts</span>
+    <span class="chip">Somatic Exercises</span>
+    <span class="chip">Interactive Habit Tracker</span>
+    <span class="chip">Cortisol-Lowering Workouts</span>
+    <span class="chip">dōTERRA Oil Blends</span>
+  </div>
+
+  <div style="margin-top:28px;">
+    <a href="https://calendly.com/stephanielopezgilmore-79zf/30min?month=2026-04" target="_blank"
+       style="display:inline-block;background:var(--rose);color:#fff;font-family:'DM Sans',sans-serif;
+              font-size:14px;font-weight:500;letter-spacing:0.04em;padding:13px 28px;
+              border-radius:40px;text-decoration:none;border:none;cursor:pointer;">
+      📅 Book a 30-Min Hormone Consultation
+    </a>
+  </div>
+</div>
+
+<!-- ════════ NAV ════════ -->
+<div class="nav-wrap">
+  <div class="nav-inner">
+    <div class="nav-tab active" onclick="show('cycle')">Cycle Syncing</div>
+    <div class="nav-tab" onclick="show('workouts')">Workouts</div>
+    <div class="nav-tab" onclick="show('meditations')">Meditations</div>
+    <div class="nav-tab" onclick="show('journal')">Journaling</div>
+    <div class="nav-tab" onclick="show('somatic')">Ayurvedic Healing</div>
+    <div class="nav-tab" onclick="show('lifestyle')">Lifestyle</div>
+    <div class="nav-tab" onclick="show('tracker')">Habit Tracker</div>
+    <div class="nav-tab" onclick="show('supplements')">Supplements</div>
+    <div class="nav-tab" onclick="show('oils')">Essential Oils</div>
+    <div class="nav-tab" onclick="show('iud')">PCOS &amp; PMS</div>
+  </div>
+</div>
+
+<div class="main">
+<div class="disclaimer">⚕️ <strong>Medical Disclaimer:</strong> This guide is for educational and wellness purposes only. Always consult your healthcare provider or registered dietitian before starting any new protocol — especially with an IUD, on hormone therapy, or taking medications.</div>
+
+<!-- ═══════════════════════════════════════
+     CYCLE SYNCING
+     ═══════════════════════════════════════ -->
+<div class="section active" id="cycle">
+  <div class="sec-head">
+    <span class="eyebrow">Cycle Syncing — Full Protocol</span>
+    <h2>Detailed Nutrition &amp; Exercise<br><em>For Every Phase</em></h2>
+    <div class="accent-bar"></div>
+    <p>Each phase has distinct hormonal chemistry that responds differently to food, movement, and stress. This detailed guide tells you exactly what to eat, how to exercise, and what to adjust in each phase — so you work with your biology, not against it.</p>
+  </div>
+
+  <div class="phase-grid">
+
+    <!-- MENSTRUAL -->
+    <div class="phase-block">
+      <div class="phase-top" style="background:#2a1018;">
+        <span class="phase-dot" style="background:#d4778a;"></span>
+        <div class="phase-label">Phase 1 · Days 1–5</div>
+        <div class="phase-name">Menstrual</div>
+        <div class="phase-days">Low Estrogen + Low Progesterone</div>
+        <div class="phase-desc" style="margin-top:8px;">Both hormones at their lowest. Cortisol and prostaglandins rise. This is a restoration phase — honor it and your body will reward you the rest of the month.</div>
+      </div>
+      <div class="phase-body">
+        <div class="phase-section">
+          <span class="phase-sec-label" style="color:#b5485e;">🍽 Nutrition Focus</span>
+          <ul class="phase-list" style="--arrow-color:#b5485e;">
+            <li style="--before-color:#b5485e;"><strong>Iron replenishment:</strong> grass-fed beef, lentils, tempeh, spinach, pumpkin seeds, dark leafy greens</li>
+            <li><strong>Anti-inflammatory omega-3s:</strong> walnuts, chia seeds, ground flaxseed, sardines (or hemp seeds for fish-free)</li>
+            <li><strong>Warming complex carbs:</strong> sweet potato, oats, brown rice, root vegetable soups — do not restrict calories</li>
+            <li><strong>Magnesium-rich foods:</strong> dark chocolate 85%+, avocado, black beans, beets — reduces cramping and mood drops</li>
+            <li><strong>Hydrate heavily</strong> — blood loss causes significant dehydration. Add electrolytes to water.</li>
+            <li><strong>Reduce:</strong> raw foods, cold drinks, excess dairy, alcohol, refined sugar, caffeine (worsens cramping and cortisol)</li>
+          </ul>
+        </div>
+        <div class="phase-section">
+          <span class="phase-sec-label" style="color:#b5485e;">🏃 Exercise Adjustments</span>
+          <ul class="phase-list">
+            <li><strong>Lower intensity by 40–50%</strong> — cortisol from prostaglandins is already elevated. Adding HIIT makes it worse.</li>
+            <li><strong>Best choices:</strong> yin yoga, restorative yoga, gentle walks (20–30 min), swimming at easy pace</li>
+            <li><strong>Skip:</strong> kickboxing, heavy lifting, sprint intervals, intense cardio</li>
+            <li><strong>If you feel good,</strong> light Pilates or gentle strength is fine — listen to your body</li>
+            <li><strong>Weight loss tip:</strong> rest now = stronger performance in follicular/ovulatory. Skipping rest increases cortisol and stalls fat loss all month.</li>
+          </ul>
+        </div>
+        <div class="phase-section">
+          <span class="phase-sec-label" style="color:#b5485e;">💆 Lifestyle + Somatic</span>
+          <ul class="phase-list">
+            <li>Castor oil liver pack on abdomen 30 min (reduces prostaglandin inflammation)</li>
+            <li>Epsom salt bath with lavender — magnesium absorption through skin</li>
+            <li>Journaling: reflect on the past cycle, release what no longer serves</li>
+            <li>Early bedtime — liver peaks its detox at 1–3am, sleep supports this</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- FOLLICULAR -->
+    <div class="phase-block">
+      <div class="phase-top" style="background:#0e2020;">
+        <span class="phase-dot" style="background:var(--teal-xl);"></span>
+        <div class="phase-label">Phase 2 · Days 6–13</div>
+        <div class="phase-name">Follicular</div>
+        <div class="phase-days">Rising Estrogen · Best Insulin Sensitivity</div>
+        <div class="phase-desc" style="margin-top:8px;">Estrogen rises and brings energy, motivation, and mental clarity with it. Insulin sensitivity is at its peak. This is your best fat-burning and learning window of the month.</div>
+      </div>
+      <div class="phase-body">
+        <div class="phase-section">
+          <span class="phase-sec-label" style="color:#2a7070;">🍽 Nutrition Focus</span>
+          <ul class="phase-list">
+            <li><strong>Lower carbs — your body burns fat most efficiently now.</strong> Carbs only around workouts.</li>
+            <li><strong>Fermented foods daily:</strong> kimchi, kefir, sauerkraut — support estrogen metabolism via estrobolome</li>
+            <li><strong>Lighter, fresher meals:</strong> large salads, smoothie bowls, raw vegetables, sprouted grains</li>
+            <li><strong>Cruciferous veg:</strong> broccoli, Brussels sprouts, kale — DIM content supports healthy estrogen clearance</li>
+            <li><strong>Flaxseed (1–2 tbsp ground daily):</strong> lignans support healthy estrogen receptor binding</li>
+            <li><strong>Prioritize protein</strong> — rising estrogen supports muscle protein synthesis; capitalize on this</li>
+          </ul>
+        </div>
+        <div class="phase-section">
+          <span class="phase-sec-label" style="color:#2a7070;">🏃 Exercise Adjustments</span>
+          <ul class="phase-list">
+            <li><strong>Ramp up intensity progressively</strong> — energy rises through the week</li>
+            <li><strong>Best for strength gains:</strong> introduce heavier weights, try new movements, increase volume</li>
+            <li><strong>Great for:</strong> full body strength, Pilates, kickboxing (by Days 10–13), HIIT circuits</li>
+            <li><strong>Cortisol tip:</strong> moderate intensity builds fitness here; extreme HIIT every day still raises cortisol — alternate with moderate days</li>
+            <li><strong>Weight loss:</strong> this phase's lower insulin + higher energy = peak fat oxidation. This is your best window for body recomposition.</li>
+          </ul>
+        </div>
+        <div class="phase-section">
+          <span class="phase-sec-label" style="color:#2a7070;">💆 Lifestyle + Somatic</span>
+          <ul class="phase-list">
+            <li>Cold shower endings — brown fat activation and dopamine boost</li>
+            <li>Start new habits, projects, or challenges — motivation is biochemically highest</li>
+            <li>Journaling: intentions, goals, new beginnings, vision for the month</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- OVULATORY -->
+    <div class="phase-block">
+      <div class="phase-top" style="background:#1e1608;">
+        <span class="phase-dot" style="background:var(--gold-xl);"></span>
+        <div class="phase-label">Phase 3 · Days 14–17</div>
+        <div class="phase-name">Ovulatory</div>
+        <div class="phase-days">Estrogen + LH Peak · Maximum Power Window</div>
+        <div class="phase-desc" style="margin-top:8px;">Your absolute performance peak. Estrogen is at its highest, testosterone surges briefly, communication skills and confidence peak. Use this window strategically for your hardest workouts and most important conversations.</div>
+      </div>
+      <div class="phase-body">
+        <div class="phase-section">
+          <span class="phase-sec-label" style="color:#b8871a;">🍽 Nutrition Focus</span>
+          <ul class="phase-list">
+            <li><strong>Highest protein priority</strong> — testosterone brief surge means maximum muscle-building response</li>
+            <li><strong>Anti-inflammatory foods to support peak performance:</strong> berries, turmeric, wild salmon (or tempeh for fish-free), avocado</li>
+            <li><strong>Fiber priority:</strong> helps bind and eliminate the high estrogen surge before it recirculates — beets, broccoli, flaxseed</li>
+            <li><strong>Moderate-high carbs</strong> on intense training days — your body is performing at its best, fuel it</li>
+            <li><strong>Zinc-rich foods:</strong> pumpkin seeds, chickpeas, cashews — support brief testosterone for libido and energy</li>
+            <li><strong>Do not undereat</strong> — inadequate fuel during peak phase suppresses the hormone surge and raises cortisol</li>
+          </ul>
+        </div>
+        <div class="phase-section">
+          <span class="phase-sec-label" style="color:#b8871a;">🏃 Exercise Adjustments</span>
+          <ul class="phase-list">
+            <li><strong>THIS is your peak performance window</strong> — go for PRs, test your max lifts</li>
+            <li><strong>Best sessions:</strong> Tuesday kickboxing full intensity, heaviest full body lifts, sprint intervals</li>
+            <li><strong>Joint awareness:</strong> elevated estrogen can slightly loosen ligaments — warm up thoroughly before heavy lifts</li>
+            <li><strong>Cortisol naturally lower now</strong> — high intensity exercise is actually well-tolerated in this phase</li>
+            <li><strong>Weight loss:</strong> muscle built in this window has lasting metabolic impact. Push harder here than any other phase.</li>
+          </ul>
+        </div>
+        <div class="phase-section">
+          <span class="phase-sec-label" style="color:#b8871a;">💆 Lifestyle + Somatic</span>
+          <ul class="phase-list">
+            <li>Schedule important meetings, client calls, presentations — communication peaks</li>
+            <li>Sensuality rituals and libido support — this is biologically your highest desire window</li>
+            <li>Journaling: gratitude, celebrating strengths, connection and relationship themes</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- LUTEAL -->
+    <div class="phase-block">
+      <div class="phase-top" style="background:#160e22;">
+        <span class="phase-dot" style="background:var(--plum-xl);"></span>
+        <div class="phase-label">Phase 4 · Days 18–28</div>
+        <div class="phase-name">Luteal</div>
+        <div class="phase-days">Progesterone Rises Then Drops · Insulin Resistance ↑</div>
+        <div class="phase-desc" style="margin-top:8px;">Progesterone rises (great for calm) then drops sharply before menstruation, triggering PMS. Insulin resistance increases — blood sugar management is critical here. Cravings are real and have a biochemical reason: serotonin drops.</div>
+      </div>
+      <div class="phase-body">
+        <div class="phase-section">
+          <span class="phase-sec-label" style="color:#6b3fa0;">🍽 Nutrition Focus</span>
+          <ul class="phase-list">
+            <li><strong>Complex carbs for serotonin:</strong> oats, sweet potato, brown rice, lentils — serotonin production requires carb insulin response</li>
+            <li><strong>Magnesium-rich foods daily:</strong> pumpkin seeds, dark chocolate, spinach, almonds, avocado — reduces PMS, bloating, cramps, anxiety</li>
+            <li><strong>Protein at every meal</strong> — stabilizes blood sugar against increasing insulin resistance</li>
+            <li><strong>Reduce caffeine:</strong> increases cortisol and worsens late luteal anxiety and insomnia</li>
+            <li><strong>Plan for cravings:</strong> have protein desserts ready (PB cups, mousse) so you don't reach for sugar</li>
+            <li><strong>Anti-bloating:</strong> reduce sodium, increase potassium (banana, avocado), drink dandelion tea</li>
+            <li><strong>Healthy fats:</strong> avocado, walnuts, olive oil — support progesterone production</li>
+          </ul>
+        </div>
+        <div class="phase-section">
+          <span class="phase-sec-label" style="color:#6b3fa0;">🏃 Exercise Adjustments</span>
+          <ul class="phase-list">
+            <li><strong>Early luteal (Days 18–22):</strong> still relatively high energy — continue moderate strength training and Pilates</li>
+            <li><strong>Late luteal (Days 23–28):</strong> shift toward walking, yoga, gentle Pilates — cortisol is more fragile</li>
+            <li><strong>Skip HIIT in last 5 days</strong> — already elevated cortisol plus hard exercise worsens PMS symptoms significantly</li>
+            <li><strong>Strength training: reduce volume by 20%</strong> but keep lifting — preserves metabolism and boosts serotonin</li>
+            <li><strong>Weight loss tip:</strong> metabolism is 100–200 calories higher in luteal phase — your body actually burns more at rest. Leverage this with moderate exercise + stable protein.</li>
+            <li><strong>Best cortisol-lowering moves:</strong> Pilates, yoga, walking in nature, swimming</li>
+          </ul>
+        </div>
+        <div class="phase-section">
+          <span class="phase-sec-label" style="color:#6b3fa0;">💆 Lifestyle + Somatic</span>
+          <ul class="phase-list">
+            <li>Prioritize sleep above everything — magnesium at 9pm, chamomile tea, Serenity diffuser</li>
+            <li>Reduce social obligations in late luteal — introversion is physiologically normal now</li>
+            <li>Journaling: release, grieve, process — the veil is thin emotionally and this is a gift if channeled</li>
+            <li>Somatic shaking and nervous system reset — cortisol management is most critical in this phase</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- end phase-grid -->
+
+  <!-- IRREGULAR CYCLES NOTE -->
+  <div class="card dark" style="margin-top:4px;">
+    <span class="card-tag tag-light">Reproductive Years + IUD Adjustment</span>
+    <h3 style="color:#f0eaf8;">When Your Cycle Is <em style="color:var(--plum-xl);">Irregular</em></h3>
+    <p class="sub">Track daily: energy level (1–10), mood, bloating, sleep quality, appetite, libido. After 6–8 weeks of logging, your personal hormonal fingerprint emerges clearly — even without a regular bleed. Use a 2-week rotation when cycles are absent: 2 weeks of follicular/ovulatory protocols, 2 weeks of luteal/menstrual protocols. Period every other month with hormonal IUD = you ARE still cycling. Use that Day 1 as your anchor point.</p>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════
+     WORKOUTS — EXPANDED WITH CORTISOL + WEIGHT
+     ═══════════════════════════════════════ -->
+<div class="section" id="workouts">
+  <div class="sec-head">
+    <span class="eyebrow">Weekly Training Plan</span>
+    <h2>Cortisol-Smart Workouts<br><em>That Accelerate Fat Loss</em></h2>
+    <div class="accent-bar"></div>
+    <p>Every session is designed to build metabolically protective muscle, burn fat, AND keep cortisol in check — because in reproductive years, chronically elevated cortisol from overtraining is the single biggest barrier to weight loss and hormone balance.</p>
+  </div>
+
+  <!-- CORTISOL + WEIGHT LOSS PRINCIPLES -->
+  <div class="grid g3" style="margin-bottom:28px;">
+    <div class="card dark">
+      <span class="card-tag tag-light">The Rule</span>
+      <h3 style="color:#f0eaf8;">Train Hard,<br><em style="color:var(--plum-xl);">Recover Harder</em></h3>
+      <p class="sub">In reproductive years, more training ≠ more results. Chronically elevated cortisol from overtraining blocks fat loss, disrupts sleep, and worsens every hormone symptom. 3–4 intense sessions per week max. The other days are recovery — they ARE training.</p>
+    </div>
+    <div class="card warm">
+      <span class="card-tag tag-gold">Weight Loss Key</span>
+      <h3>Muscle Is Your<br><em>Metabolic Engine</em></h3>
+      <p class="m">Strength training 3× per week raises resting metabolic rate, improves insulin sensitivity, and directly counters the muscle loss (sarcopenia) from declining estrogen. 130–150g protein daily feeds this engine. Without muscle, the metabolism spirals downward regardless of calories cut.</p>
+    </div>
+    <div class="card sage">
+      <span class="card-tag tag-sage">Cortisol Protocol</span>
+      <h3>The 45-Minute<br><em>Rule</em></h3>
+      <p class="m" style="color:var(--text-sub);">Keep intense sessions under 45–60 minutes. After 60 minutes of intense exercise, cortisol spikes sharply in reproductive years women — undoing recovery, disrupting sleep, and storing fat in the abdomen. Quality over quantity. Every single time.</p>
+    </div>
+  </div>
+
+  <!-- MONDAY -->
+  <div class="workout-day">
+    <div class="workout-head" style="background:linear-gradient(135deg,#2a1a3a,var(--plum));">
+      <span class="workout-emoji">🏋️</span>
+      <div>
+        <h3>Monday — Full Body Strength</h3>
+        <p>HIGH CARB ~175g  ·  50–60 min  ·  Cortisol Impact: Moderate</p>
+      </div>
+    </div>
+    <div class="workout-body">
+      <ul class="ex-list">
+        <li class="ex-item">
+          <div class="ex-name">Goblet Squat</div>
+          <div class="ex-desc">Hold DB at chest. Feet shoulder-width, toes slightly out. Lower to parallel — chest tall, knees track over toes. Drive through heels. The king of compound movements for glutes, quads, and core together.</div>
+          <div class="ex-sets">4 × 12<br>60s rest</div>
+        </li>
+        <li class="ex-item">
+          <div class="ex-name">Romanian Deadlift</div>
+          <div class="ex-desc">Hinge at hips, push hips back, lower along legs. Feel hamstring stretch, then drive hips forward. Critical for posterior chain — the glute-hamstring connection weakened by declining estrogen. Spine neutral throughout.</div>
+          <div class="ex-sets">4 × 10<br>75s rest</div>
+        </li>
+        <li class="ex-item">
+          <div class="ex-name">Dumbbell Chest Press</div>
+          <div class="ex-desc">Lie on bench or floor. Press from chest to full extension in slight arc. Lower with 3-second count. Full range builds bone density at sternum. Targets chest, anterior deltoid, triceps.</div>
+          <div class="ex-sets">3 × 12<br>60s rest</div>
+        </li>
+        <li class="ex-item">
+          <div class="ex-name">Bent-Over Row</div>
+          <div class="ex-desc">Hinge to 45°, core braced. Pull DBs to hip — lead with elbow, squeeze lat at top. Think pull from armpit not hand. Builds upper back for posture as estrogen drops and forward rounding increases.</div>
+          <div class="ex-sets">4 × 12<br>60s rest</div>
+        </li>
+        <li class="ex-item">
+          <div class="ex-name">Shoulder Press</div>
+          <div class="ex-desc">Start at ear height, press overhead without arching back. Core engaged, ribs down. Protects rotator cuff integrity which is vulnerable in reproductive years due to declining collagen and estrogen.</div>
+          <div class="ex-sets">3 × 12<br>60s rest</div>
+        </li>
+        <li class="ex-item">
+          <div class="ex-name">Glute Bridge + Pulse</div>
+          <div class="ex-desc">Heels planted, drive hips up — squeeze hard at top, pulse 10×, then lower. Add weight on hips when ready. Finisher that addresses glute atrophy from estrogen decline without heavy axial loading on the spine.</div>
+          <div class="ex-sets">3 × 20<br>30s rest</div>
+        </li>
+      </ul>
+      <div class="cortisol-box">
+        <strong>🌿 Cortisol-Smart Tip — Monday</strong>
+        <p>Keep total session under 60 min. Finish with 5 min of box breathing (inhale 4, hold 4, exhale 4, hold 4) before leaving the gym. This actively lowers the cortisol spike from the session and signals recovery to begin faster.</p>
+      </div>
+      <div class="weight-box">
+        <strong>⚖️ Weight Loss Optimization — Monday</strong>
+        <p>Monday's compound movements (squat + deadlift + press + row) trigger the highest hormonal response of any exercise — testosterone and GH surge post-session. Eat your post-workout meal within 45 minutes (protein + fast carbs). This is the most important nutrition window of the week.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- TUESDAY -->
+  <div class="workout-day">
+    <div class="workout-head" style="background:linear-gradient(135deg,#2a1010,var(--rose));">
+      <span class="workout-emoji">🥊</span>
+      <div>
+        <h3>Tuesday — Kickboxing + Strength Supersets</h3>
+        <p>HIGH CARB ~175g  ·  55–60 min max  ·  Cortisol Impact: High — manage carefully</p>
+      </div>
+    </div>
+    <div class="workout-body">
+      <ul class="ex-list">
+        <li class="ex-item">
+          <div class="ex-name">Kickboxing Circuit</div>
+          <div class="ex-desc">3 rounds × 8 min: Jab-cross-hook combos (30s on/10s off), front kicks + roundhouse (20 each leg), squat + double uppercut (15 reps). 90s rest between rounds. This IS your Tuesday cardio — don't add extra after.</div>
+          <div class="ex-sets">3 rounds<br>90s rest</div>
+        </li>
+        <li class="ex-item">
+          <div class="ex-name">Superset A: Sumo Squat + Lateral Raise</div>
+          <div class="ex-desc">Wide stance sumo squat (inner thighs + glutes) immediately followed by dumbbell lateral raises (side deltoids). No rest between the two moves. 60s rest after the superset. Keeps heart rate elevated while muscles recover.</div>
+          <div class="ex-sets">3 × 15+12<br>60s between SS</div>
+        </li>
+        <li class="ex-item">
+          <div class="ex-name">Superset B: Step-Up + Bicep Curl</div>
+          <div class="ex-desc">Step onto box or bench, drive through heel, alternate legs. Immediately into standing bicep curls. Unilateral step-ups correct side imbalances and improve balance — proprioception declines in reproductive years and needs training.</div>
+          <div class="ex-sets">3 × 12ea + 15<br>60s between SS</div>
+        </li>
+        <li class="ex-item">
+          <div class="ex-name">Superset C: Hip Thrust + Tricep Dip</div>
+          <div class="ex-desc">Weighted hip thrust (back on bench, drive heels, squeeze glutes 1 sec at top) immediately into tricep dips. Hip thrusts are the single most effective glute-building exercise — non-negotiable for women in reproductive years.</div>
+          <div class="ex-sets">3 × 12+15<br>75s between SS</div>
+        </li>
+      </ul>
+      <div class="cortisol-box">
+        <strong>🌿 Cortisol-Smart Tip — Tuesday</strong>
+        <p>Tuesday is your highest-cortisol-demand day. Do NOT add extra cardio after this session. Eat your pre-workout meal (sweet potato + protein) 90 minutes before. Post-session: banana + protein shake immediately, then 10 min of legs-up-the-wall pose to activate the parasympathetic nervous system and start cortisol recovery.</p>
+      </div>
+      <div class="weight-box">
+        <strong>⚖️ Weight Loss Optimization — Tuesday</strong>
+        <p>The kickboxing + superset combination is your highest calorie-burn session of the week. Eat your largest carb day today. Carbohydrates post-intense exercise replenish glycogen and actually LOWER cortisol by triggering insulin — making this the one time carbs immediately support fat loss by stopping muscle breakdown.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- WEDNESDAY -->
+  <div class="workout-day">
+    <div class="workout-head" style="background:linear-gradient(135deg,#0e1e1e,var(--teal));">
+      <span class="workout-emoji">🧘</span>
+      <div>
+        <h3>Wednesday — Mat Pilates</h3>
+        <p>LOW CARB ~80g  ·  50–60 min  ·  Cortisol Impact: LOW — actively cortisol-lowering</p>
+      </div>
+    </div>
+    <div class="workout-body">
+      <ul class="ex-list">
+        <li class="ex-item"><div class="ex-name">Pelvic Tilts + Breathwork</div><div class="ex-desc">10 slow reps — inhale: anterior tilt (release lower back). Exhale: posterior tilt (press into mat). Activates deep transverse abdominis and pelvic floor. Breathwork activates the vagus nerve and begins parasympathetic shift before the session starts.</div><div class="ex-sets">10 slow<br>warm-up</div></li>
+        <li class="ex-item"><div class="ex-name">The Hundred</div><div class="ex-desc">Legs tabletop or 45°. Curl head + shoulders off mat. Arms pump vigorously — inhale 5 beats, exhale 5 beats × 10 sets. Builds deep core endurance. The breathing pattern specifically reduces cortisol mid-session.</div><div class="ex-sets">100 pumps<br>× 1 set</div></li>
+        <li class="ex-item"><div class="ex-name">Roll-Up</div><div class="ex-desc">Lie flat, arms overhead. Exhale: peel spine off mat vertebra by vertebra. Inhale at top. Exhale: lower with complete control. Spinal articulation maintains bone density and counters the forward compression of desk posture.</div><div class="ex-sets">3 × 8<br>slow + controlled</div></li>
+        <li class="ex-item"><div class="ex-name">Side-Lying Leg Series</div><div class="ex-desc">Lie on side in straight line. Top leg: 12 lifts, then 5 forward circles each direction. Bottom leg: 12 inner thigh lifts. Targets glute med, abductors, adductors — muscles that protect knee and hip joint as estrogen drops and collagen decreases.</div><div class="ex-sets">12 each<br>per side</div></li>
+        <li class="ex-item"><div class="ex-name">Teaser (Modified → Full)</div><div class="ex-desc">Modified: sit at 45° lean, hold 5 sec. Full: from lying, simultaneously lift straight legs + torso to V-balance. The peak Pilates integration exercise — works every core layer simultaneously. Build over weeks.</div><div class="ex-sets">3 × 5<br>3s hold</div></li>
+        <li class="ex-item"><div class="ex-name">Swan + Back Extension</div><div class="ex-desc">Face down, hands under shoulders. Press to sphinx using back muscles only — not hands. Hold 2 sec. Strengthens erectors, opens chest, counteracts forward rounding posture. Critical for spinal bone density and lung capacity.</div><div class="ex-sets">3 × 10<br>2s hold</div></li>
+      </ul>
+      <div class="cortisol-box">
+        <strong>🌿 Wednesday Is Your Cortisol Reset Day</strong>
+        <p>Pilates breathwork measurably lowers serum cortisol. Low carbs + low intensity + diaphragmatic breathing = the most powerful mid-week nervous system reset in this plan. Consider adding 10 minutes of meditation or NSDR (non-sleep deep rest) immediately after. This day's investment pays dividends for Thursday and Friday's performance.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- THURSDAY -->
+  <div class="workout-day">
+    <div class="workout-head" style="background:linear-gradient(135deg,#0e1e0e,var(--sage));">
+      <span class="workout-emoji">🦵</span>
+      <div>
+        <h3>Thursday — Lower Body Strength + Pilates Core</h3>
+        <p>MODERATE CARB ~130g  ·  60 min  ·  Cortisol Impact: Moderate</p>
+      </div>
+    </div>
+    <div class="workout-body">
+      <ul class="ex-list">
+        <li class="ex-item"><div class="ex-name">Heavy Squat</div><div class="ex-desc">Heaviest squat day. Tempo: 3 seconds down, 1 second pause at bottom, explode up. Squats trigger the highest testosterone and growth hormone response of any exercise — a critical hormonal stimulus for women in reproductive years who need these signals.</div><div class="ex-sets">5 × 8<br>90s rest</div></li>
+        <li class="ex-item"><div class="ex-name">Reverse Lunge</div><div class="ex-desc">Step back — rear knee hovers 1 inch from floor. Drive through front heel to return. Reverse lunge is kinder to the knee joint than forward lunge — preferred in reproductive years when joint inflammation and ligament looseness can occur.</div><div class="ex-sets">4 × 12 each<br>60s rest</div></li>
+        <li class="ex-item"><div class="ex-name">Bulgarian Split Squat</div><div class="ex-desc">Rear foot elevated on bench. Lower rear knee toward floor. The single most effective unilateral exercise for glutes and quads. Reveals and corrects left-right imbalances. Start bodyweight, add dumbbells progressively.</div><div class="ex-sets">3 × 10 each<br>75s rest</div></li>
+        <li class="ex-item"><div class="ex-name">Calf Raises (Weighted)</div><div class="ex-desc">Stand on step edge for full range. Rise to toes, hold 1 second, lower fully below step. Calf contractions pump venous blood back to heart and support lymphatic flow. Maintains bone density in heel bone through impact loading.</div><div class="ex-sets">4 × 20<br>45s rest</div></li>
+        <li class="ex-item"><div class="ex-name">Dead Bug (Core Finisher)</div><div class="ex-desc">Lie on back, arms up, knees at 90°. Lower opposite arm + leg simultaneously — lower back stays pressed into mat the entire time. Gold-standard anti-extension core exercise. Safer for pelvic floor than crunches.</div><div class="ex-sets">3 × 10 each<br>slow</div></li>
+        <li class="ex-item"><div class="ex-name">Pelvic Floor Bridge</div><div class="ex-desc">Standard glute bridge + deliberate Kegel squeeze at the top of every rep. Hold 3 seconds. Pelvic floor weakness is near-universal in reproductive years. This exercise addresses bladder control, core stability, and sexual function simultaneously.</div><div class="ex-sets">3 × 15<br>3s hold at top</div></li>
+      </ul>
+      <div class="weight-box">
+        <strong>⚖️ Weight Loss Optimization — Thursday</strong>
+        <p>Lower body has the largest muscles in the body. Squats, lunges, and hip hinges create the biggest metabolic demand and caloric afterburn (EPOC). The 48-hour muscle repair process from Thursday's session keeps metabolism elevated through the weekend. This is your second most important session for body recomposition.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- FRIDAY -->
+  <div class="workout-day">
+    <div class="workout-head" style="background:linear-gradient(135deg,#201408,var(--gold));">
+      <span class="workout-emoji">💪</span>
+      <div>
+        <h3>Friday — Upper Body Strength</h3>
+        <p>HIGH CARB ~175g  ·  50–60 min  ·  Cortisol Impact: Moderate</p>
+      </div>
+    </div>
+    <div class="workout-body">
+      <ul class="ex-list">
+        <li class="ex-item"><div class="ex-name">Incline DB Press</div><div class="ex-desc">Bench at 30–45°. Press from chest in slight arc. 3-second lowering phase. Upper chest + shoulder health. The incline angle supports the rotator cuff which becomes vulnerable as estrogen and collagen decline in reproductive years.</div><div class="ex-sets">4 × 10<br>75s rest</div></li>
+        <li class="ex-item"><div class="ex-name">Overhead Press</div><div class="ex-desc">Start at ear/jaw height, press to full extension — no elbow lock. Core braced, ribs down. Builds shoulder integrity and overhead strength. Women lose shoulder strength rapidly in reproductive years without direct training. Bone density in the arm increases with loading.</div><div class="ex-sets">4 × 10<br>75s rest</div></li>
+        <li class="ex-item"><div class="ex-name">Single-Arm Dumbbell Row</div><div class="ex-desc">Knee and hand on bench. Pull from hanging to hip — elbow straight back, squeeze lat. 3-sec lowering. Reveals and corrects side imbalances. Key for posture correction — rounded shoulders worsen with estrogen loss.</div><div class="ex-sets">4 × 12 each<br>60s rest</div></li>
+        <li class="ex-item"><div class="ex-name">Face Pull — Band or Cable</div><div class="ex-desc">Pull to face level, elbows high + wide, thumbs toward ears. Targets rear deltoid and external rotators — chronically weak in most women. Critical for rotator cuff health and preventing the forward posture that accelerates in this phase of life.</div><div class="ex-sets">3 × 20<br>45s rest</div></li>
+        <li class="ex-item"><div class="ex-name">Tricep Overhead Extension</div><div class="ex-desc">Seated, hold one heavy DB overhead with both hands. Lower behind head — upper arms fixed. Largest arm muscle. Functional pressing strength. Also trains the long head of the tricep which inserts at the shoulder — shoulder stability bonus.</div><div class="ex-sets">3 × 15<br>60s rest</div></li>
+        <li class="ex-item"><div class="ex-name">Hammer Curl + Pronation</div><div class="ex-desc">Neutral grip curl up — rotate palm down at top, supinate back as you lower. Hits bicep + brachialis + forearm. Wrists and elbows become vulnerable in reproductive years. Training forearm rotation protects these joints long-term.</div><div class="ex-sets">3 × 14<br>60s rest</div></li>
+      </ul>
+      <div class="cortisol-box">
+        <strong>🌿 End the Training Week Strong</strong>
+        <p>Friday upper body strength builds bone density in the wrists, arms, and spine — directly combating osteoporosis risk that rises as estrogen declines. After your session: foam roll 5 min, then practice the 4-7-8 breathing technique (inhale 4 counts, hold 7, exhale 8) for 4 rounds. This is the most evidence-based breathing technique for cortisol reduction.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- SAT + SUN -->
+  <div class="workout-day">
+    <div class="workout-head" style="background:linear-gradient(135deg,#10101e,#3a3a6a);">
+      <span class="workout-emoji">🚶 🌸</span>
+      <div>
+        <h3>Saturday — Active Recovery  ·  Sunday — Stretch &amp; Restore</h3>
+        <p>LOW CARB ~75g both days  ·  Cortisol Impact: ACTIVELY LOWERING — protect these days</p>
+      </div>
+    </div>
+    <div class="workout-body">
+      <ul class="ex-list">
+        <li class="ex-item"><div class="ex-name">Saturday: Nature Walk</div><div class="ex-desc">30–45 min at conversational pace in nature. Green space exposure measurably lowers cortisol beyond indoor walking. Leave earbuds out for the last 10 minutes — listen to birds, wind, natural sounds. This is nervous system medicine, not just exercise.</div><div class="ex-sets">30–45 min<br>conversational pace</div></li>
+        <li class="ex-item"><div class="ex-name">Sunday: Legs Up the Wall</div><div class="ex-desc">Sit close to wall, swing legs up. Stay 10–15 minutes. Reverses venous blood flow, drains lactic acid from legs, activates parasympathetic nervous system, and measurably reduces cortisol. The single most restorative yoga posture for reproductive years women. Non-negotiable.</div><div class="ex-sets">10–15 min<br>breathe deeply</div></li>
+        <li class="ex-item"><div class="ex-name">Sunday: Stretch Sequence</div><div class="ex-desc">90-90 hip stretch (90 sec each side) → doorway chest opener (60 sec each side) → supine spinal twist (2 min each side) → child's pose (3 min). This sequence undoes the week's accumulated tension and prepares your body for Monday's full body training. Consistency here prevents injury.</div><div class="ex-sets">20–25 min<br>no strain</div></li>
+        <li class="ex-item"><div class="ex-name">Sunday: Pilates Reformer (optional)</div><div class="ex-desc">If you have reformer access, a 45-min gentle reformer session is perfect for Sunday — low cortisol stimulus, deep stretch, core activation, and joint decompression. This is superior to rest-only for reproductive years joint health and spinal disc hydration.</div><div class="ex-sets">45 min<br>gentle flow</div></li>
+      </ul>
+      <div class="cortisol-box">
+        <strong>🌿 Weekend Recovery Is Not Optional</strong>
+        <p>Muscle is not built during workouts — it is built during recovery. Skipping Saturday or Sunday recovery to "train more" is the most common and most costly mistake in reproductive years fitness. It elevates cortisol, impairs sleep, stalls fat loss, and increases injury risk. Protect these two days as fiercely as any training day.</p>
+      </div>
+    </div>
+  </div>
+
+</div><!-- end workouts -->
+
+<!-- ═══════════════════════════════════════
+     MEDITATIONS
+     ═══════════════════════════════════════ -->
+<div class="section" id="meditations">
+  <div class="sec-head">
+    <span class="eyebrow">Guided Meditations</span>
+    <h2>Insight Timer &amp; Audio<br><em>Practices for Every Symptom</em></h2>
+    <div class="accent-bar"></div>
+    <p>Meditation directly lowers cortisol, reduces hot flash frequency, improves sleep quality, and eases anxiety — all without any side effects. These are specific Insight Timer search terms and practice types matched to your reproductive years symptoms. Replace the placeholder links below with your own preferred links.</p>
+  </div>
+
+  <div class="disclaimer" style="background:var(--bg-plum); border-left-color:var(--plum);">
+    <strong>How to use this section:</strong> Open the Insight Timer app and search the exact term shown on each card to find the meditation. Bookmark your favorites for easy daily access.
+  </div>
+
+  <div class="grid g3">
+
+    <div class="med-card">
+      <div class="med-head" style="background:linear-gradient(135deg,#160e22,var(--plum));">
+        <div class="m-dur">10–20 min</div>
+        <h4>Yoga Nidra for Deep Sleep</h4>
+        <div class="m-sub">Night sweats · Insomnia · Nervous system repair</div>
+      </div>
+      <div class="med-body">
+        <span class="benefit-label">Why it works</span>
+        <p>Yoga Nidra (non-sleep deep rest / NSDR) has been shown in clinical studies to reduce cortisol by up to 32% in a single session. It activates the parasympathetic nervous system deeply, lowers core body temperature (directly helping night sweats), and creates the neurological equivalent of 4 hours of sleep in 20 minutes.</p>
+        <p><strong>Insight Timer search:</strong> "Yoga Nidra sleep reproductive years" or "NSDR deep rest"</p>
+        <p><strong>Best time:</strong> At bedtime or when waking at 3am unable to return to sleep</p>
+        <div class="product-links">
+          <!-- UPDATE THIS LINK to your Insight Timer recommendation -->
+          <a href="https://insig.ht/Y51e5k8tw2b" target="_blank" class="med-link it">🎧 Open Insight Timer</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="med-card">
+      <div class="med-head" style="background:linear-gradient(135deg,#0e1e1e,var(--teal));">
+        <div class="m-dur">5–15 min</div>
+        <h4>Body Scan for Anxiety</h4>
+        <div class="m-sub">Anxiety · Irritability · Racing thoughts · Cortisol</div>
+      </div>
+      <div class="med-body">
+        <span class="benefit-label">Why it works</span>
+        <p>A body scan meditation systematically relaxes every muscle group while training awareness away from anxious thought loops. This activates the vagus nerve — the primary nerve for parasympathetic calm — and measurably reduces the physical tension that accompanies reproductive years anxiety and irritability.</p>
+        <p><strong>Insight Timer search:</strong> "body scan anxiety menopause" or "progressive muscle relaxation"</p>
+        <p><strong>Best time:</strong> Afternoons when anxiety peaks, or at bedtime</p>
+        <div class="product-links">
+          <a href="https://insig.ht/Y51e5k8tw2b" target="_blank" class="med-link it">🎧 Open Insight Timer</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="med-card">
+      <div class="med-head" style="background:linear-gradient(135deg,#1e0e10,var(--rose));">
+        <div class="m-dur">10–20 min</div>
+        <h4>Cooling Visualization</h4>
+        <div class="m-sub">Hot flashes · Night sweats · Temperature regulation</div>
+      </div>
+      <div class="med-body">
+        <span class="benefit-label">Why it works</span>
+        <p>Guided cooling visualizations (imagining cool water, mountain air, moonlight) have been studied specifically for hot flash frequency and intensity. The brain's thermoregulatory center responds to vivid imagery — women who practice cooling meditations 3× per week report up to 40% reduction in hot flash severity within 4 weeks.</p>
+        <p><strong>Insight Timer search:</strong> "cooling meditation hot flashes menopause" or "temperature regulation visualization"</p>
+        <p><strong>Best time:</strong> Before sleep, or when a hot flash begins</p>
+        <div class="product-links">
+          <a href="https://insig.ht/Y51e5k8tw2b" target="_blank" class="med-link it">🎧 Open Insight Timer</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="med-card">
+      <div class="med-head" style="background:linear-gradient(135deg,#1e1408,var(--gold));">
+        <div class="m-dur">5–10 min</div>
+        <h4>Morning Cortisol Reset</h4>
+        <div class="m-sub">Low energy · Brain fog · Stress · Weight gain</div>
+      </div>
+      <div class="med-body">
+        <span class="benefit-label">Why it works</span>
+        <p>Cortisol naturally peaks 20–30 minutes after waking (the Cortisol Awakening Response). A brief morning meditation — before checking your phone — directs this peak constructively, improving focus and energy while preventing the spiral into anxiety. Done consistently, it retrains the stress response system over 4–6 weeks.</p>
+        <p><strong>Insight Timer search:</strong> "morning cortisol reset" or "morning energy meditation 10 minutes"</p>
+        <p><strong>Best time:</strong> Within 15 minutes of waking, before phone, before coffee</p>
+        <div class="product-links">
+          <a href="https://insig.ht/Y51e5k8tw2b" target="_blank" class="med-link it">🎧 Open Insight Timer</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="med-card">
+      <div class="med-head" style="background:linear-gradient(135deg,#0e1a10,var(--sage));">
+        <div class="m-dur">15–30 min</div>
+        <h4>Hormonal Balance Meditation</h4>
+        <div class="m-sub">All symptoms · Full system reset · Weekly practice</div>
+      </div>
+      <div class="med-body">
+        <span class="benefit-label">Why it works</span>
+        <p>Longer, deeper meditations specifically designed for hormonal balance incorporate breathwork, body awareness, and visualization of the endocrine system. These practices target the hypothalamic-pituitary-adrenal (HPA) axis — the master hormonal control system — and have shown measurable changes in FSH, LH, and cortisol in reproductive years women within 8 weeks of daily practice.</p>
+        <p><strong>Insight Timer search:</strong> "hormonal balance meditation women" or "endocrine healing meditation"</p>
+        <p><strong>Best time:</strong> Weekend mornings, or as a weekly deep reset practice</p>
+        <div class="product-links">
+          <a href="https://insig.ht/Y51e5k8tw2b" target="_blank" class="med-link it">🎧 Open Insight Timer</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="med-card">
+      <div class="med-head" style="background:linear-gradient(135deg,#1a0e18,#7a3060);">
+        <div class="m-dur">10–20 min</div>
+        <h4>Self-Compassion &amp; Body Image</h4>
+        <div class="m-sub">Low libido · Weight changes · Emotional wellbeing</div>
+      </div>
+      <div class="med-body">
+        <span class="benefit-label">Why it works</span>
+        <p>Body changes in reproductive years — weight shifts, skin changes, libido fluctuations — can create significant psychological distress that actually worsens hormonal symptoms through the cortisol pathway. Self-compassion meditations (Kristin Neff's work is excellent here) measurably reduce cortisol and improve body image in menopausal women, which in turn reduces symptom severity.</p>
+        <p><strong>Insight Timer search:</strong> "self-compassion body image women" or "Kristin Neff self-compassion"</p>
+        <p><strong>Best time:</strong> Luteal phase when body criticism tends to peak</p>
+        <div class="product-links">
+          <a href="https://insig.ht/Y51e5k8tw2b" target="_blank" class="med-link it">🎧 Open Insight Timer</a>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- end meditation grid -->
+
+  <!-- MEDITATION SCHEDULE -->
+  <div class="card dark">
+    <span class="card-tag tag-light">Recommended Schedule</span>
+    <h3 style="color:#f0eaf8;">Your Weekly <em style="color:var(--plum-xl);">Meditation Rhythm</em></h3>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:14px;">
+      <div><p style="color:var(--gold-xl);font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;margin-bottom:6px;">Morning (Daily — 5–10 min)</p><p style="color:#c8bcdc;font-size:13.5px;line-height:1.65;">Cortisol reset meditation before checking your phone. This single habit is the highest-leverage morning practice in this plan.</p></div>
+      <div><p style="color:var(--teal-xl);font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;margin-bottom:6px;">Post-Workout (3× week)</p><p style="color:#c8bcdc;font-size:13.5px;line-height:1.65;">5 min body scan or 4-7-8 breathing after Tue, Thu, Fri sessions. Lowers post-exercise cortisol spike and accelerates recovery.</p></div>
+      <div><p style="color:var(--plum-xl);font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;margin-bottom:6px;">Bedtime (Nightly — 10–20 min)</p><p style="color:#c8bcdc;font-size:13.5px;line-height:1.65;">Yoga Nidra or body scan. The most powerful single practice for sleep quality and night sweat reduction. Non-negotiable if sleep is disrupted.</p></div>
+      <div><p style="color:var(--rose-xl);font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;margin-bottom:6px;">Luteal Phase (Days 18–28)</p><p style="color:#c8bcdc;font-size:13.5px;line-height:1.65;">Add the self-compassion and hormonal balance meditations during luteal phase when cortisol is most fragile and emotional reactivity peaks.</p></div>
+    </div>
+  </div><!-- end card dark -->
+
+  <p style="font-size:12px;color:var(--text-muted);margin-top:24px;padding-top:16px;border-top:1px solid var(--border);font-style:italic;">This program contains affiliate links, meaning I may earn a commission at no extra cost to you.</p>
+</div>
+
+<!-- ═+
+     JOURNALING
+     ═══════════════════════════════════════ -->
+<div class="section" id="journal">
+  <div class="sec-head">
+    <span class="eyebrow">Journaling Prompts</span>
+    <h2>Phase-Synced Prompts<br><em>For Every Season of You</em></h2>
+    <div class="accent-bar"></div>
+    <p>Journaling is one of the most evidence-supported tools for reducing cortisol, processing emotional reactivity, and building the self-awareness needed to cycle sync effectively. These prompts are matched to your hormonal phases for maximum therapeutic impact.</p>
+  </div>
+
+  <div class="grid g2">
+
+    <div class="prompt-card pm">
+      <span class="prompt-phase" style="color:var(--rose);">🔴 Menstrual Phase — Days 1–5</span>
+      <h4>Release, Rest &amp; Reflect</h4>
+      <ul class="prompt-list">
+        <li>What from this past cycle no longer serves me and is ready to be released?</li>
+        <li>Where have I been pushing against my natural energy instead of flowing with it?</li>
+        <li>What does my body need most right now that I have been ignoring?</li>
+        <li>If I could rest completely today, what would I actually want to do?</li>
+        <li>What grief or sadness have I been carrying that needs to be honored and let go?</li>
+        <li>What am I most proud of from the past month, no matter how small?</li>
+        <li>How have my symptoms been this cycle — and what patterns am I noticing?</li>
+      </ul>
+    </div>
+
+    <div class="prompt-card pf">
+      <span class="prompt-phase" style="color:var(--teal);">🟢 Follicular Phase — Days 6–13</span>
+      <h4>Plant Seeds &amp; Set Intentions</h4>
+      <ul class="prompt-list">
+        <li>What is one bold thing I want to begin this month that I've been putting off?</li>
+        <li>What does my ideal version of health, energy, and vitality actually look and feel like?</li>
+        <li>What new habit would create the most positive ripple effect in my life right now?</li>
+        <li>What would I try if I knew I couldn't fail?</li>
+        <li>Who do I want to be at the end of this reproductive years transition? Describe her in detail.</li>
+        <li>What is one limiting belief about my body or age that I am ready to release?</li>
+        <li>What am I most curious about right now — what calls me to learn or explore?</li>
+      </ul>
+    </div>
+
+    <div class="prompt-card po">
+      <span class="prompt-phase" style="color:var(--gold);">🟡 Ovulatory Phase — Days 14–17</span>
+      <h4>Connect, Express &amp; Create</h4>
+      <ul class="prompt-list">
+        <li>What truth have I been holding back that needs to be expressed — to myself or someone else?</li>
+        <li>What lights me up with genuine excitement right now?</li>
+        <li>How can I use my peak energy and confidence this week to move something important forward?</li>
+        <li>What does sensuality, pleasure, and desire mean to me at this stage of my life?</li>
+        <li>Who in my life makes me feel most seen, celebrated, and energized?</li>
+        <li>If I could design my ideal day — body, energy, relationships, work — what would it look like?</li>
+        <li>What am I most grateful for in this body and this life right now?</li>
+      </ul>
+    </div>
+
+    <div class="prompt-card pl">
+      <span class="prompt-phase" style="color:var(--plum);">🟣 Luteal Phase — Days 18–28</span>
+      <h4>Feel, Process &amp; Integrate</h4>
+      <ul class="prompt-list">
+        <li>What emotions are rising right now that are asking to be acknowledged — not fixed?</li>
+        <li>Where in my life am I overextending or people-pleasing at the expense of my own wellbeing?</li>
+        <li>What boundaries need to be honored or reset this week?</li>
+        <li>What does my inner critic say most often during this phase — and is it true?</li>
+        <li>What is one thing I can say no to this week without guilt?</li>
+        <li>My cravings right now are telling me I need: ________. How can I meet that need wisely?</li>
+        <li>What would I like to say to my younger self about this transition she is moving through?</li>
+      </ul>
+    </div>
+
+    <div class="prompt-card pd">
+      <span class="prompt-phase" style="color:var(--sage);">🟤 Daily Check-In (All Phases)</span>
+      <h4>Morning &amp; Evening Practice</h4>
+      <ul class="prompt-list">
+        <li><strong>Morning (5 min):</strong> Today I feel _____ in my body. My energy is _____. One thing I am grateful for is ___. One intention I am setting is ___.</li>
+        <li><strong>Evening (5 min):</strong> Today my body needed _____. I gave it _____. One moment of joy was _____. Tomorrow I will support myself by _____.</li>
+        <li>On a scale of 1–10 today: Energy __ · Mood __ · Sleep quality __ · Bloating __ · Brain fog __</li>
+        <li>What did I eat today that made me feel good? What made me feel sluggish or off?</li>
+        <li>Did I move my body today? How did that feel — or what got in the way?</li>
+        <li>What stress am I carrying right now — and what would release it?</li>
+      </ul>
+    </div>
+
+    <div class="prompt-card" style="border-left:5px solid var(--plum-l);">
+      <span class="prompt-phase" style="color:var(--plum);">💜 Deeper Healing Prompts</span>
+      <h4>For the Hard Days</h4>
+      <ul class="prompt-list">
+        <li>What does this transition want me to become? What is it asking me to let go of?</li>
+        <li>If my symptoms could speak, what would they be trying to tell me?</li>
+        <li>What part of my identity am I grieving as my body changes — and how can I honor that?</li>
+        <li>Where have I been treating my body as an enemy instead of an ally?</li>
+        <li>What would it mean to be in a loving, trusting relationship with my own body from today?</li>
+        <li>What do I wish someone had told me about this chapter of womanhood?</li>
+        <li>In 10 years, what do I want to be able to say about how I moved through this transition?</li>
+      </ul>
+    </div>
+
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════
+     SOMATIC EXERCISES
+     ═══════════════════════════════════════ -->
+<div class="section" id="somatic">
+  <div class="sec-head">
+    <span class="eyebrow">Somatic Exercises</span>
+    <h2>Body-Based Practices That<br><em>Discharge Cortisol Physically</em></h2>
+    <div class="accent-bar"></div>
+    <p>Somatic exercises work directly with the body's stress response — discharging cortisol and adrenaline through physical movement rather than just mentally trying to relax. These practices are particularly powerful for reproductive years women because the nervous system becomes dysregulated as hormones fluctuate.</p>
+  </div>
+
+  <div class="grid g2">
+
+    <div class="somatic-card">
+      <div class="somatic-head" style="background:linear-gradient(135deg,#160e22,var(--plum));">
+        <div class="somatic-icon">🫨</div>
+        <div>
+          <h4>Therapeutic Tremoring (TRE)</h4>
+          <span class="s-tag">Cortisol Release · Trauma Discharge · Nervous System Reset</span>
+        </div>
+      </div>
+      <div class="somatic-body">
+        <p style="font-size:13.5px;color:var(--text-sub);margin-bottom:14px;line-height:1.68;">TRE (Tension & Trauma Releasing Exercises) activates the body's natural tremor mechanism — the same neurogenic shaking animals use to discharge stress after danger. Human bodies have this same capacity. Tremoring directly releases stored cortisol and adrenaline from muscle tissue, reducing baseline stress hormones over time.</p>
+        <ul class="somatic-steps">
+          <li><strong>Step 1: Tire the legs (2–3 min)</strong> Stand against wall in a partial squat (wall sit) until legs begin to tremble naturally. This fatigues the muscle spindles and sets up tremoring.</li>
+          <li><strong>Step 2: Lie down (1 min)</strong> Come to the floor on your back. Soles of feet together, knees falling open (butterfly position). Let the legs and hips find their natural resting position.</li>
+          <li><strong>Step 3: Allow tremoring (5–15 min)</strong> The body may begin to tremble, shake, or vibrate — in legs, hips, abdomen, or anywhere. Do not stop this. It is not a seizure; it is your nervous system discharging. Simply breathe and allow it.</li>
+          <li><strong>Step 4: Rest (5 min)</strong> Extend legs flat. Rest completely. Notice the warmth, tingling, or calm that follows tremoring. This is cortisol leaving the tissue.</li>
+        </ul>
+        <span class="somatic-dur" style="background:var(--bg-plum);color:var(--plum);">15–25 min total · 2–3× per week</span>
+      </div>
+    </div>
+
+    <div class="somatic-card">
+      <div class="somatic-head" style="background:linear-gradient(135deg,#0e1e1e,var(--teal));">
+        <div class="somatic-icon">🫁</div>
+        <div>
+          <h4>Vagal Toning Breathwork</h4>
+          <span class="s-tag">Vagus Nerve · Anxiety · Heart Rate Variability · Calm</span>
+        </div>
+      </div>
+      <div class="somatic-body">
+        <p style="font-size:13.5px;color:var(--text-sub);margin-bottom:14px;line-height:1.68;">The vagus nerve is the primary conduit of the parasympathetic nervous system. Perimenopausal anxiety and hot flashes are partly driven by low vagal tone. Extended exhale breathing — where the exhale is longer than the inhale — directly stimulates vagal activity, lowering heart rate, blood pressure, and cortisol within minutes.</p>
+        <ul class="somatic-steps">
+          <li><strong>4-7-8 Breathing</strong> Inhale through nose for 4 counts. Hold for 7 counts. Exhale slowly through mouth for 8 counts. Repeat 4–8 rounds. The extended exhale is what activates the vagus nerve — this is the most clinically studied breathing technique for cortisol reduction.</li>
+          <li><strong>Humming / Bee Breath (Bhramari)</strong> Inhale deeply, then exhale slowly while humming. The vibration of humming directly stimulates the vagus nerve via its branches in the throat. Do 10 rounds. Particularly effective for anxiety and hot flashes.</li>
+          <li><strong>Physiological Sigh (Andrew Huberman Protocol)</strong> Two quick inhales through the nose (double inhale), then one long exhale through the mouth. This is the fastest single breath for nervous system downregulation — works in under 60 seconds.</li>
+        </ul>
+        <span class="somatic-dur" style="background:var(--bg-teal);color:var(--teal);">5–15 min · Daily or as needed</span>
+      </div>
+    </div>
+
+    <div class="somatic-card">
+      <div class="somatic-head" style="background:linear-gradient(135deg,#0e1a10,var(--sage));">
+        <div class="somatic-icon">🪵</div>
+        <div>
+          <h4>Grounding &amp; Earthing Practice</h4>
+          <span class="s-tag">Cortisol · Inflammation · Brain Fog · Nervous System</span>
+        </div>
+      </div>
+      <div class="somatic-body">
+        <p style="font-size:13.5px;color:var(--text-sub);margin-bottom:14px;line-height:1.68;">Direct physical contact with the earth (bare feet on grass, soil, or sand) has been shown in peer-reviewed research to reduce cortisol rhythms, lower inflammation markers, and improve sleep quality. The earth has a negative electrical charge that neutralizes the positive charge accumulated from stress hormones.</p>
+        <ul class="somatic-steps">
+          <li><strong>Morning grounding (10–20 min)</strong> Walk barefoot on grass, sand, or soil while doing your morning light exposure. Combine two cortisol-regulating practices into one. Even concrete or stone has some earthing effect.</li>
+          <li><strong>Somatic grounding scan</strong> Stand barefoot. Feel the weight and pressure of your feet on the ground. Slowly scan sensation from feet → ankles → calves → knees → hips → belly → chest → shoulders → crown. This brings awareness out of anxious thought and into present-moment body sensation — the foundation of all somatic work.</li>
+          <li><strong>Cold-water earthing</strong> Walking barefoot in shallow water (stream, beach, even wet grass) combines earthing with cold thermoreceptor activation for a powerful dual cortisol-reduction effect.</li>
+        </ul>
+        <span class="somatic-dur" style="background:var(--bg-sage);color:var(--sage);">10–30 min · Daily ideally</span>
+      </div>
+    </div>
+
+    <div class="somatic-card">
+      <div class="somatic-head" style="background:linear-gradient(135deg,#1e0e10,var(--rose));">
+        <div class="somatic-icon">🤗</div>
+        <div>
+          <h4>Self-Hold &amp; Havening</h4>
+          <span class="s-tag">Anxiety · Emotional Regulation · Safety Signal · Cortisol</span>
+        </div>
+      </div>
+      <div class="somatic-body">
+        <p style="font-size:13.5px;color:var(--text-sub);margin-bottom:14px;line-height:1.68;">Havening is a gentle self-applied touch technique that uses slow, rhythmic stroking of the arms, face, and palms to generate delta waves in the brain — the same waves present in deep sleep. This directly lowers cortisol, reduces emotional reactivity, and creates a felt sense of safety in the body within 5–10 minutes.</p>
+        <ul class="somatic-steps">
+          <li><strong>The Basic Self-Haven</strong> Cross arms, place hands on upper arms (as if hugging yourself). Slowly stroke both hands down from shoulders to elbows simultaneously, like brushing raindrops off. Repeat slowly for 2–3 minutes while humming or counting. The rhythm is the medicine.</li>
+          <li><strong>Face Havening</strong> Using fingertips of both hands, slowly stroke from forehead down to cheeks, then from under the eyes down to the corners of the mouth. Very gentle pressure. Repeat for 2 minutes. Activates GABA receptors in the skin.</li>
+          <li><strong>Palm Havening</strong> Stroke one palm with the fingers of the other hand repeatedly. Switch hands. Continue for 2 minutes while breathing slowly. Palms have the highest concentration of touch receptors connected to the calm-signaling nervous system.</li>
+          <li><strong>Use when:</strong> anxiety spikes, hot flash begins, irritability peaks, before a stressful event, or waking at 3am. Works fastest when done consistently.</li>
+        </ul>
+        <span class="somatic-dur" style="background:var(--bg-rose);color:var(--rose);">5–15 min · As needed · Anytime</span>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════
+     LIFESTYLE
+     ═══════════════════════════════════════ -->
+<div class="section" id="lifestyle">
+  <div class="sec-head">
+    <span class="eyebrow">Lifestyle Medicine</span>
+    <h2>The Daily Practices That<br><em>Amplify Everything</em></h2>
+    <div class="accent-bar"></div>
+    <p>These non-negotiable lifestyle pillars are the foundation that makes nutrition, exercise, and supplements actually work. Without them, even the best supplement stack cannot overcome chronic cortisol, poor sleep, and xenoestrogen exposure.</p>
+  </div>
+
+  <div class="ls-grid">
+    <div class="ls-card"><div class="ls-icon">😴</div><h4>Sleep Architecture</h4><p>7–9 hours in a cool room (65–68°F reduces night sweats). Magnesium glycinate at 9pm. Screens off by 9:30pm. Blue light glasses if needed. The liver peaks its hormone detox at 1–3am — every hour of sleep lost is an hour of hormone processing lost.</p></div>
+    <div class="ls-card"><div class="ls-icon">🧘</div><h4>Cortisol Management</h4><p>10 min daily 4-7-8 breathing before your phone. Afternoon somatic practice. Evening diffuser ritual. Limit high-urgency tasks to morning cortisol peak. One word to internalize: decelerate. Cortisol responds to pace, not just to "stress."</p></div>
+    <div class="ls-card"><div class="ls-icon">💧</div><h4>Hydration Protocol</h4><p>2.5–3L filtered water daily. Begin with 16oz warm lemon water before anything else. Electrolytes on workout days (LMNT or pinch sea salt + lemon + coconut water). Proper hydration measurably reduces hot flash frequency within 2 weeks.</p></div>
+    <div class="ls-card"><div class="ls-icon">🌅</div><h4>Morning Light</h4><p>10–20 min outdoor light within 60 minutes of waking — before phone, before coffee. Sets your circadian clock, primes your cortisol peak for morning (where it belongs), and improves the depth of sleep that night. Free and irreplaceable.</p></div>
+    <div class="ls-card"><div class="ls-icon">🚿</div><h4>Contrast Therapy</h4><p>End showers with 30–60 seconds cold water, 3–5× per week. Activates brown fat, raises dopamine by up to 250%, reduces perceived hot flash intensity over time by training thermoregulation. Build from cool to cold over 3 weeks.</p></div>
+    <div class="ls-card"><div class="ls-icon">🌡️</div><h4>Infrared Sauna</h4><p>2–3× per week, 20–30 min. Eliminates toxins through skin, reduces cortisol, relieves joint pain, and trains the thermoregulatory system. Add 2 drops of Frankincense or Eucalyptus EO inside for combined aromatic + thermal benefit.</p></div>
+    <div class="ls-card"><div class="ls-icon">🧴</div><h4>Reduce Xenoestrogens</h4><p>Clean beauty (EWG Verified or Think Dirty app). Glass food storage — never heat in plastic. Natural cleaning products. Filtered tap water. Parabens, phthalates, and BPA in conventional products mimic estrogen and compound the hormonal burden your liver already carries.</p></div>
+    <div class="ls-card"><div class="ls-icon">📓</div><h4>Symptom Tracking</h4><p>2-minute daily log: energy (1–10), sleep quality, mood, bloating, cycle day, workout, symptoms. Apps: MyFLO, Clue, or a simple notes file. After 8 weeks, your personal hormonal fingerprint emerges — predictable patterns you can plan around.</p></div>
+    <div class="ls-card"><div class="ls-icon">🤝</div><h4>Community + Connection</h4><p>Oxytocin from genuine human connection directly counters cortisol at the biochemical level. This is physiology, not sentiment. Reproductive Years community (in-person or online) shows measurable symptom improvement. You are not alone in this — find your people.</p></div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════
+     HABIT TRACKER
+     ═══════════════════════════════════════ -->
+<div class="section" id="tracker">
+  <div class="sec-head">
+    <span class="eyebrow">Interactive Habit Tracker</span>
+    <h2>Track Your Daily Habits<br><em>Week by Week</em></h2>
+    <div class="accent-bar"></div>
+    <p>Click any day circle to mark it complete. Your weekly completion score updates automatically. Reset at the start of each week. Consistency — not perfection — is what transforms hormonal health over time.</p>
+  </div>
+
+  <div class="tracker-wrap">
+    <div class="tracker-top">
+      <div>
+        <h3>Weekly Habit Tracker</h3>
+        <p>Click each day to mark complete — build your streak</p>
+      </div>
+      <div class="tracker-month-label" id="tracker-week-label">Week of —</div>
+    </div>
+
+    <!-- NUTRITION habits -->
+    <div class="habit-section">
+      <span class="habit-section-title">🥦 Nutrition</span>
+      <div class="habit-grid">
+        <div class="habit-header">
+          <span>Habit</span>
+          <div class="day-labels">
+            <div class="day-lbl">MON</div><div class="day-lbl">TUE</div><div class="day-lbl">WED</div>
+            <div class="day-lbl">THU</div><div class="day-lbl">FRI</div><div class="day-lbl">SAT</div><div class="day-lbl">SUN</div>
+          </div>
+        </div>
+        <!-- habits rendered by JS below -->
+        <div id="habits-nutrition"></div>
+      </div>
+    </div>
+
+    <!-- MOVEMENT habits -->
+    <div class="habit-section" style="border-top:1px solid var(--border);padding-top:20px;">
+      <span class="habit-section-title">💪 Movement</span>
+      <div id="habits-movement"></div>
+    </div>
+
+    <!-- WELLNESS habits -->
+    <div class="habit-section" style="border-top:1px solid var(--border);padding-top:20px;">
+      <span class="habit-section-title">🌿 Wellness Rituals</span>
+      <div id="habits-wellness"></div>
+    </div>
+
+    <div class="tracker-footer">
+      <div class="tracker-score">
+        <div class="score-ring">
+          <svg width="60" height="60" viewBox="0 0 60 60">
+            <circle cx="30" cy="30" r="24" fill="none" stroke="#e8e0f0" stroke-width="5"/>
+            <circle id="score-circle" cx="30" cy="30" r="24" fill="none" stroke="#6b3fa0" stroke-width="5"
+              stroke-dasharray="150.8" stroke-dashoffset="150.8" stroke-linecap="round"/>
+          </svg>
+          <div class="score-pct" id="score-pct">0%</div>
+        </div>
+        <div class="score-label">
+          <h4 id="score-title">Keep going!</h4>
+          <p id="score-sub">Check off your habits daily</p>
+        </div>
+      </div>
+      <div class="tracker-btns">
+        <button class="tbtn pri" onclick="saveTracker()">💾 Save Week</button>
+        <button class="tbtn sec" onclick="loadTracker()">📂 Load Saved</button>
+        <button class="tbtn rst" onclick="resetTracker()">↺ Reset</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Tips -->
+  <div class="grid g3">
+    <div class="card warm">
+      <span class="card-tag tag-plum">The Science</span>
+      <h3>Why Tracking <em>Works</em></h3>
+      <p class="m">The act of checking a habit creates a dopamine release — making the habit itself more rewarding over time. Visual progress (seeing a streak grow) activates the brain's reward center and builds intrinsic motivation. This is why a simple tracker outperforms willpower every time.</p>
+    </div>
+    <div class="card warm">
+      <span class="card-tag tag-sage">The Rule</span>
+      <h3>Never Miss <em>Twice</em></h3>
+      <p class="m">Missing one day is an accident. Missing two is starting a new (worse) habit. The only rule in this system: if you miss a day, the next day is non-negotiable. Perfection is not the goal. Direction is. 70% consistency over 90 days transforms hormonal health more than 100% for 2 weeks.</p>
+    </div>
+    <div class="card warm">
+      <span class="card-tag tag-rose">Minimum Viable</span>
+      <h3>On Hard Days, <em>Do Less</em></h3>
+      <p class="m">On luteal phase days when energy is low: the 2-minute rule. Commit to just 2 minutes of each habit. Meditate for 2 minutes. Walk to the end of the driveway. Drink one glass of water. Starting is the hardest part — momentum builds from there. Mark it done.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════
+     SUPPLEMENTS
+     ═══════════════════════════════════════ -->
+<div class="section" id="supplements">
+  <div class="sec-head">
+    <span class="eyebrow">Supplement Protocol</span>
+    <h2>Streamlined Stack —<br><em>Essential Tier First</em></h2>
+    <div class="accent-bar"></div>
+    <p>Start with the Essential Tier for 90 days (<a href="https://link.doterra.com/GccFZC" target="_blank" style="color:var(--rose);">90 Day Reset</a>), then add from the Supportive Tier based on remaining symptoms.</p>
+  </div>
+  <div class="grid g2">
+    <div class="supp-card"><div class="supp-icon">🔬</div><div><div class="supp-name">DIM (Diindolylmethane)</div><div class="supp-dose">150–200mg with dinner daily</div><div class="supp-why">Supports healthy estrogen metabolism. Reduces dominance symptoms: bloating, weight gain, breast tenderness. Cannot be adequately replaced by food alone in reproductive years.</div><div class="product-links"><a href="https://amzn.to/4e1B0Fq" target="_blank" class="pl-btn am">🛒 Amazon</a></div></div></div>
+    <div class="supp-card"><div class="supp-icon">🌾</div><div><div class="supp-name">Magnesium Glycinate</div><div class="supp-dose">300–400mg at bedtime daily</div><div class="supp-why">Single most impactful supplement: sleep, anxiety, cortisol, muscle cramps, constipation. Most reproductive years women are deficient. Glycinate form absorbs best without digestive upset.</div><div class="product-links"><a href="https://amzn.to/4trvSza" target="_blank" class="pl-btn am">🛒 Amazon</a></div></div></div>
+    <div class="supp-card"><div class="supp-icon">☀️</div><div><div class="supp-name">Vitamin D3 + K2</div><div class="supp-dose">2000–5000 IU D3 + 100mcg K2 daily</div><div class="supp-why">D3 acts as a hormone regulator. Near-universal deficiency in reproductive years women. K2 directs calcium to bones not arteries. Test levels annually — most women need higher doses than they think.</div><div class="product-links"><a href="https://amzn.to/3QBd162" target="_blank" class="pl-btn am">🛒 Amazon</a></div></div></div>
+    <div class="supp-card"><div class="supp-icon">🐟</div><div><div class="supp-name">Omega-3 (Fish Oil or Algae)</div><div class="supp-dose">2–3g EPA/DHA with breakfast</div><div class="supp-why">Reduces brain inflammation (fog), hot flash intensity, joint pain, and cardiovascular risk.</div><div class="product-links"><a href="https://link.doterra.com/Xyhm1y" target="_blank" class="pl-btn dt">🌿 dōTERRA Omega-3</a></div></div></div>
+    <div class="supp-card"><div class="supp-icon">⚡</div><div><div class="supp-name">Creatine Monohydrate</div><div class="supp-dose">3–5g daily post-workout or AM</div><div class="supp-why">Muscle retention, cognitive function (brain fog), energy. Emerging research shows significant benefit for reproductive years women specifically. Pairs synergistically with strength training.</div><div class="product-links"><a href="https://amzn.to/4sLJkws" target="_blank" class="pl-btn am">🛒 Amazon</a></div></div></div>
+    <div class="supp-card"><div class="supp-icon">🧬</div><div><div class="supp-name">MetaPWR Advantage</div><div class="supp-dose">1 sachet daily in water or smoothie</div><div class="supp-why">Contains NMN and resveratrol — preclinical studies suggest metabolic health is bolstered by increasing NADH and NAD+ production and activating SIRT longevity genes. Also contains nine types of marine collagen tripeptides, which may improve skin elasticity, density, and firmness.</div><div class="product-links"><a href="https://link.doterra.com/Xyhm1y" target="_blank" class="pl-btn dt">🌿 dōTERRA MetaPWR</a></div></div></div>
+  </div>
+  <p style="font-size:12px;color:var(--text-muted);margin-top:24px;padding-top:16px;border-top:1px solid var(--border);font-style:italic;">This program contains affiliate links, meaning I may earn a commission at no extra cost to you.</p>
+</div>
+
+<!-- ═══════════════════════════════════════
+     ESSENTIAL OILS
+     ═══════════════════════════════════════ -->
+<div class="section" id="oils">
+  <div class="sec-head">
+    <span class="eyebrow">dōTERRA Essential Oils</span>
+    <h2>Roller Ball &amp; Diffuser Blends<br><em>For Every Symptom</em></h2>
+    <div class="accent-bar"></div>
+    <p>Roller ball dilution: 10–12 drops total per 10ml fractionated coconut oil. Always dilute. Patch test before use. If on HRT: replace Clary Sage with Geranium in all recipes.</p>
+  </div>
+  <div class="grid g2">
+    <div class="eo-card">
+      <div class="eo-head" style="background:linear-gradient(135deg,#2a1a3a,var(--plum));">
+        <h4>🧠 Brain Fog Clarity Roller</h4><div class="es">Temples · Wrists · Back of neck</div>
+      </div>
+      <div class="eo-body">
+        <div class="eo-drops"><span class="eo-drop">Rosemary 5 drops</span><span class="eo-drop">Peppermint 3 drops</span><span class="eo-drop">Wild Orange 3 drops</span><span class="eo-drop">Frankincense 2 drops</span></div>
+        <p class="eo-inst">Fill 10ml roller with FCO. Apply before demanding tasks. Rosemary (1,8-cineole) measurably improves memory + cognitive speed within minutes. <strong>dōTERRA Motivate Blend is a perfect ready-made substitute.</strong></p>
+        <div class="eo-bens"><span class="eb">Brain fog</span><span class="eb">Memory</span><span class="eb">Focus</span><span class="eb">Alertness</span></div>
+        <div class="product-links"><a href="https://link.doterra.com/Ea4d9p" target="_blank" class="pl-btn dt">🌿 dōTERRA Rosemary</a><a href="https://link.doterra.com/dTz7MD" target="_blank" class="pl-btn dt">🌿 Motivate Blend</a></div>
+      </div>
+    </div>
+    <div class="eo-card">
+      <div class="eo-head" style="background:linear-gradient(135deg,#1a0e18,var(--rose));">
+        <h4>🌡️ Hot Flash Cooling Roller</h4><div class="es">Back of neck · Chest · Wrists — keep at bedside</div>
+      </div>
+      <div class="eo-body">
+        <div class="eo-drops"><span class="eo-drop">Peppermint 5 drops</span><span class="eo-drop">Clary Sage* 3 drops</span><span class="eo-drop">Geranium 3 drops</span><span class="eo-drop">Eucalyptus 2 drops</span></div>
+        <p class="eo-inst">FCO base. 30 min before bed + at 3am as needed. Peppermint menthol activates TRPM8 cold receptors — genuine cooling sensation that interrupts hot flashes. *Replace Clary Sage with extra Geranium if on HRT.</p>
+        <div class="eo-bens"><span class="eb">Hot flashes</span><span class="eb">Night sweats</span><span class="eb">Cooling</span></div>
+        <div class="product-links"><a href="https://link.doterra.com/NHLLEp" target="_blank" class="pl-btn dt">🌿 dōTERRA Peppermint</a><a href="https://link.doterra.com/aHVGuG" target="_blank" class="pl-btn dt">🌿 Geranium</a></div>
+      </div>
+    </div>
+    <div class="eo-card">
+      <div class="eo-head" style="background:linear-gradient(135deg,#1a1a08,var(--gold));">
+        <h4>💔 Libido + Sensuality Roller</h4><div class="es">Wrists · Décolletage · Lower abdomen</div>
+      </div>
+      <div class="eo-body">
+        <div class="eo-drops"><span class="eo-drop">Ylang Ylang 4 drops</span><span class="eo-drop">Sandalwood 4 drops</span><span class="eo-drop">Wild Orange 3 drops</span><span class="eo-drop">Jasmine 2 drops</span></div>
+        <p class="eo-inst">Jojoba oil base. Apply 20–30 min before intimacy or as daily ritual. <strong>dōTERRA Whisper Women's Blend is the perfect ready-made option</strong> — specifically formulated for feminine sensuality.</p>
+        <div class="eo-bens"><span class="eb">Libido</span><span class="eb">Sensuality</span><span class="eb">Connection</span></div>
+        <div class="product-links"><a href="https://link.doterra.com/ka4u7o" target="_blank" class="pl-btn dt">🌿 Whisper Blend</a></div>
+      </div>
+    </div>
+    <div class="eo-card">
+      <div class="eo-head" style="background:linear-gradient(135deg,#0e0e1e,#3a2a50);">
+        <h4>😴 Deep Sleep Roller</h4><div class="es">Temples · Soles of feet — 20 min before sleep</div>
+      </div>
+      <div class="eo-body">
+        <div class="eo-drops"><span class="eo-drop">Lavender 5 drops</span><span class="eo-drop">Roman Chamomile 3 drops</span><span class="eo-drop">Vetiver 2 drops</span><span class="eo-drop">Cedarwood 2 drops</span></div>
+        <p class="eo-inst">FCO base. Apply 20 min before sleep. <strong>dōTERRA Serenity Restful Blend is the perfect ready-made substitute.</strong> Cedarwood stimulates melatonin production naturally.</p>
+        <div class="eo-bens"><span class="eb">Sleep onset</span><span class="eb">Deep sleep</span><span class="eb">Melatonin</span></div>
+        <div class="product-links"><a href="https://link.doterra.com/ka4u7o" target="_blank" class="pl-btn dt">🌿 Serenity Blend</a><a href="https://link.doterra.com/G6Wm9O" target="_blank" class="pl-btn dt">🌿 Cedarwood</a></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+  <p style="font-size:12px;color:var(--text-muted);margin-top:24px;padding-top:16px;border-top:1px solid var(--border);font-style:italic;">This program contains affiliate links, meaning I may earn a commission at no extra cost to you.</p>
+
+<!-- ═══════════════════════════════════════
+     IUD + HRT
+     ═══════════════════════════════════════ -->
+<div class="section" id="iud">
+  <div class="sec-head">
+    <span class="eyebrow">Personalized Adaptations</span>
+    <h2>Targeted Support for<br><em>PCOS &amp; Severe PMS</em></h2>
+    <div class="accent-bar"></div>
+  </div>
+  <div class="opt-block" style="border-left-color:var(--teal);">
+    <h4>Option A — Hormonal IUD <em>(Mirena / Liletta)</em> — No HRT</h4>
+    <p>Your IUD delivers localized progestin to the uterus. Your ovaries still produce reproductive years estrogen fluctuations. Period every other month = you ARE still cycling. Use Day 1 as your anchor. Track symptoms (energy, mood, bloat, sleep) when periods are absent — your 2-week rotation replaces the calendar.</p>
+    <p><strong>Avoid:</strong> High-dose Vitex (may interfere with IUD progestin). All other supplements, teas, and EOs on this plan are compatible.</p>
+    <p><strong>Clary Sage EO:</strong> Diffuser use at low doses (2 drops) is generally considered safe. Topical roller near abdomen — consult your gynecologist first.</p>
+    <div class="pills"><span class="pill t">Track symptoms, not just bleeds</span><span class="pill t">2-week rotation when irregular</span><span class="pill r">Avoid high-dose Vitex</span><span class="pill g">Liver detox foods priority</span></div>
+  </div>
+  <div class="opt-block" style="border-left-color:var(--gold);">
+    <h4>Option B — HRT <em>(Estradiol + Progesterone)</em> — No IUD</h4>
+    <p>This plan dramatically enhances HRT outcomes — your liver needs to efficiently process both natural and supplemental hormones. A sluggish liver means hormones recirculate even on HRT, causing symptoms.</p>
+    <p><strong>Remove from plan:</strong> Black Cohosh (interaction risk with estradiol), Vitex (contraindicated on HRT), high-dose phytoestrogen supplements, Red Clover tea. <strong>Keep everything else.</strong></p>
+    <p><strong>Essential oils CRITICAL change:</strong> Remove Clary Sage from ALL blends and diffusers. Replace with Geranium everywhere. All other dōTERRA oils are HRT-compatible.</p>
+    <div class="pills"><span class="pill gold">Remove Clary Sage EO completely</span><span class="pill gold">Remove Black Cohosh + Vitex</span><span class="pill gold">Remove Red Clover tea</span><span class="pill g">Maximize liver support</span></div>
+  </div>
+  <div class="opt-block" style="border-left-color:var(--rose);">
+    <h4>Option C — IUD + Recently Stopped Estradiol <em>(Transition Period)</em></h4>
+    <p>Your body is clearing estradiol metabolites while managing reproductive years fluctuations. The IUD continues local progestin delivery. This 4–8 week transition requires specific support.</p>
+    <p><strong>Add immediately:</strong> Calcium D-Glucarate 500mg twice daily — prevents the colon from reabsorbing cleared estrogen back into circulation (directly addresses your bloating and constipation symptoms).</p>
+    <p><strong>Reduce workout intensity in weeks 1–2:</strong> cortisol is elevated during hormonal transition. Full schedule returns in week 3. Prioritize the liver + colon detox teas (Dandelion + Milk Thistle + Nettle, Chamomile + Passionflower) from day one.</p>
+    <div class="pills"><span class="pill r">Add Calcium D-Glucarate immediately</span><span class="pill r">Reduce intensity weeks 1–2</span><span class="pill r">Liver + colon teas priority</span><span class="pill r">Avoid Vitex</span></div>
+  </div>
+</div>
+
+
+</div><!-- end main -->
+
+<script>
+// ══════════════════════════════════════
+// TAB NAVIGATION
+// ══════════════════════════════════════
+function show(id) {
+  document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+  document.querySelectorAll('.nav-tab').forEach(t => t.classList.remove('active'));
+  const sec = document.getElementById(id);
+  if (sec) sec.classList.add('active');
+  event.target.classList.add('active');
+  window.scrollTo({ top: document.querySelector('.nav-wrap').offsetTop - 5, behavior: 'smooth' });
+}
+
+// ══════════════════════════════════════
+// HABIT TRACKER
+// ══════════════════════════════════════
+const HABITS = {
+  nutrition: [
+    { name: '💧 2.5–3L water', color: '#3a9898' },
+    { name: '🥩 130–150g protein', color: '#b5485e' },
+    { name: '🥦 Vegetables (2+ cups)', color: '#5a8f60' },
+    { name: '🚫 No refined sugar', color: '#6b3fa0' },
+    { name: '🍌 Pre/post workout fuel', color: '#b8871a' },
+    { name: '🌿 Morning lemon water', color: '#3d6642' },
+  ],
+  movement: [
+    { name: '🏋️ Scheduled workout', color: '#6b3fa0' },
+    { name: '🚶 10k+ steps / walk', color: '#3a9898' },
+    { name: '🧘 Pilates or yoga', color: '#b5485e' },
+    { name: '🌿 Grounding barefoot', color: '#5a8f60' },
+  ],
+  wellness: [
+    { name: '🧘 10 min meditation', color: '#6b3fa0' },
+    { name: '📓 Journal entry', color: '#b8871a' },
+    { name: '💊 AM supplements', color: '#3a9898' },
+    { name: '🌾 Magnesium PM', color: '#b5485e' },
+    { name: '😴 In bed by 10pm', color: '#3d6642' },
+    { name: '🌿 dōTERRA oil ritual', color: '#9b6dc5' },
+    { name: '📵 No screens after 9:30', color: '#6b3fa0' },
+  ]
+};
+
+const DAYS = ['MON','TUE','WED','THU','FRI','SAT','SUN'];
+const DAY_COLORS = { 0:'#6b3fa0',1:'#b5485e',2:'#3a9898',3:'#5a8f60',4:'#b8871a',5:'#3d6642',6:'#9b6dc5' };
+
+let state = {}; // state['nutrition-0-3'] = true means habit 0, day 3 checked
+
+function buildCategory(catId, habits) {
+  const container = document.getElementById('habits-' + catId);
+  if (!container) return;
+  let html = '';
+  habits.forEach((h, hi) => {
+    html += `<div class="habit-row">
+      <div class="habit-info">
+        <span class="habit-dot" style="background:${h.color}"></span>
+        <span class="habit-name">${h.name}</span>
+      </div>
+      <div class="habit-checks">`;
+    DAYS.forEach((d, di) => {
+      const key = `${catId}-${hi}-${di}`;
+      const on = state[key];
+      html += `<div class="hc${on ? ' on' : ''}"
+        style="${on ? `background:${h.color};` : ''}"
+        onclick="toggle('${catId}',${hi},${di},'${h.color}')"
+        title="${d}">${on ? '✓' : ''}</div>`;
+    });
+    html += `</div></div>`;
+  });
+  container.innerHTML = html;
+}
+
+function toggle(cat, hi, di, color) {
+  const key = `${cat}-${hi}-${di}`;
+  state[key] = !state[key];
+  buildCategory(cat, HABITS[cat]);
+  updateScore();
+}
+
+function updateScore() {
+  const total = Object.values(HABITS).flat().length * 7;
+  const done  = Object.values(state).filter(Boolean).length;
+  const pct   = total > 0 ? Math.round((done / total) * 100) : 0;
+  const circ  = 150.8;
+  const offset = circ - (pct / 100) * circ;
+  const circle = document.getElementById('score-circle');
+  const pctEl  = document.getElementById('score-pct');
+  const title  = document.getElementById('score-title');
+  const sub    = document.getElementById('score-sub');
+  if (circle) circle.style.strokeDashoffset = offset;
+  if (pctEl)  pctEl.textContent = pct + '%';
+  if (title)  title.textContent = pct >= 80 ? '🌟 Outstanding!' : pct >= 60 ? '🔥 Great momentum!' : pct >= 40 ? '💪 Building habit!' : 'Keep going!';
+  if (sub)    sub.textContent = `${done} of ${total} habits complete this week`;
+}
+
+function saveTracker() {
+  try {
+    localStorage.setItem('peri_tracker_state', JSON.stringify(state));
+    alert('✅ Week saved! Your progress is stored in this browser.');
+  } catch(e) { alert('Could not save — try exporting the file to your own web server.'); }
+}
+
+function loadTracker() {
+  try {
+    const saved = localStorage.getItem('peri_tracker_state');
+    if (saved) {
+      state = JSON.parse(saved);
+      buildAll();
+      updateScore();
+      alert('✅ Previous week loaded!');
+    } else {
+      alert('No saved data found for this browser.');
+    }
+  } catch(e) { alert('Could not load saved data.'); }
+}
+
+function resetTracker() {
+  if (confirm('Reset all habit checks for this week?')) {
+    state = {};
+    buildAll();
+    updateScore();
+  }
+}
+
+function buildAll() {
+  buildCategory('nutrition', HABITS.nutrition);
+  buildCategory('movement',  HABITS.movement);
+  buildCategory('wellness',  HABITS.wellness);
+}
+
+// Set week label
+function setWeekLabel() {
+  const el = document.getElementById('tracker-week-label');
+  if (!el) return;
+  const now = new Date();
+  const day = now.getDay();
+  const diff = now.getDate() - day + (day === 0 ? -6 : 1);
+  const mon = new Date(now.setDate(diff));
+  const options = { month: 'short', day: 'numeric' };
+  el.textContent = 'Week of ' + mon.toLocaleDateString('en-US', options);
+}
+
+// Init
+setWeekLabel();
+buildAll();
+updateScore();
+</script>
+</body>
+</html>
